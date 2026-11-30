@@ -364,6 +364,7 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = "PÓTHOS";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
 				INFOPLIST_KEY_NSCameraUsageDescription = "PÓTHOS nutzt die Kamera ausschließlich, um ISBN-Barcodes von Büchern zu scannen.";
 				INFOPLIST_KEY_NSFaceIDUsageDescription = "PÓTHOS nutzt Face ID, um deine persönlichen Daten und Finanzen vor fremden Blicken zu schützen.";
@@ -398,6 +399,7 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = "PÓTHOS";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
 				INFOPLIST_KEY_NSCameraUsageDescription = "PÓTHOS nutzt die Kamera ausschließlich, um ISBN-Barcodes von Büchern zu scannen.";
 				INFOPLIST_KEY_NSFaceIDUsageDescription = "PÓTHOS nutzt Face ID, um deine persönlichen Daten und Finanzen vor fremden Blicken zu schützen.";

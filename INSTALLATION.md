@@ -2,6 +2,8 @@
 
 Diese Anleitung beschreibt die private Installation **ohne App Store**, direkt über Xcode.
 
+> **Kein Mac?** Dann gilt [WINDOWS.md](WINDOWS.md): Ein Cloud-Mac baut die App, installiert wird von Windows aus oder über TestFlight.
+
 > **Wichtig:** Die App wurde in einer Linux-Umgebung ohne Xcode entwickelt. Der plattformunabhängige Kern (PothosKit) ist dort kompiliert und getestet. Der erste Build der iOS-App findet auf deinem Mac statt. Falls Xcode dabei Fehler meldet, siehe Abschnitt „Erster Build: Fehler beheben“.
 
 ---

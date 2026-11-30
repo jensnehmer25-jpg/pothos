@@ -49,11 +49,14 @@ tools/                       App-Icon-Generator, String-Catalog-Generator
 
 Die ausführliche Anleitung, auch zu Developer Mode, abgelaufenen Profilen, TestFlight und Gerätewechsel, steht in **[INSTALLATION.md](INSTALLATION.md)**.
 
+**Kein Mac vorhanden?** Mit einem Windows-Laptop baut ein Cloud-Mac (GitHub Actions) die App. Installiert wird über Sideloadly (kostenlos) oder TestFlight. Siehe **[WINDOWS.md](WINDOWS.md)**.
+
 ## Dokumentation
 
 | Datei | Inhalt |
 |---|---|
 | [INSTALLATION.md](INSTALLATION.md) | Installation über Xcode, Signierung, Updates, Fehlerbehebung |
+| [WINDOWS.md](WINDOWS.md) | Ohne Mac: Cloud-Build, Sideloadly, TestFlight |
 | [ARCHITECTURE.md](ARCHITECTURE.md) | Architektur, Architekturentscheidungen (ADRs), Regeln der Engines |
 | [DATA_MODEL.md](DATA_MODEL.md) | Alle Entitäten, Felder, Beziehungen, Eindeutigkeit, Löschregeln |
 | [BACKUP.md](BACKUP.md) | Backup-Format, Wiederherstellung, Konfliktstrategie, Migration |
