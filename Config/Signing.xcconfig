@@ -1,0 +1,14 @@
+// PÓTHOS – personal signing configuration
+//
+// 1. Replace POTHOS_BUNDLE_ID with a unique identifier, e.g. de.<yourname>.pothos
+//    (with a free Personal Team the identifier must be globally unique).
+// 2. Optionally enter your Team ID here – or simply pick your "Personal Team"
+//    in Xcode under Target › Signing & Capabilities (Xcode stores it there).
+//
+// Local overrides that should not be committed can go into
+// Config/Signing.local.xcconfig (ignored by git).
+
+POTHOS_BUNDLE_ID = de.example.pothos
+DEVELOPMENT_TEAM =
+
+#include? "Signing.local.xcconfig"

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="70%">
+      <stop offset="0" stop-color="#24211D"/>
+      <stop offset="1" stop-color="#0B0B0B"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#F0DCA6"/><stop offset="0.45" stop-color="#C9A866"/><stop offset="1" stop-color="#8E6E36"/></linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <g opacity="0.55" fill="none" stroke-linecap="round">
+    <path d="M -40 300 C 180 260 260 420 480 380 S 820 250 1080 330" stroke="#2B2823" stroke-width="3"/>
+    <path d="M -30 760 C 200 700 340 820 560 760 S 880 640 1060 700" stroke="#26231F" stroke-width="2"/>
+    <path d="M 120 -20 C 160 200 90 380 180 560 S 140 900 220 1060" stroke="#221F1B" stroke-width="2"/>
+    <path d="M 860 -30 C 820 180 930 330 880 520 S 950 860 900 1060" stroke="#24211D" stroke-width="2"/>
+  </g>
+  <g>
+    <path d="M 585.2 892.3 L 596.9 889.6 L 608.4 886.5 L 619.9 883.1 L 631.2 879.2 L 642.4 874.9 L 653.5 870.3 L 664.4 865.3 L 675.1 859.9 L 685.6 854.2 L 695.9 848.1 L 706.0 841.7 L 715.9 834.9 L 725.6 827.8 L 735.0 820.4 L 744.1 812.6 L 753.0 804.6 L 761.6 796.2 L 769.9 787.6 L 777.9 778.7 L 785.6 769.5 L 792.9 760.1 L 800.0 750.4 L 806.7 740.5 L 813.1 730.3 L 819.1 720.0 L 824.8 709.4 L 830.1 698.7 L 835.0 687.8 L 839.6 676.7 L 843.8 665.5 L 847.6 654.1 L 851.0 642.7 L 854.1 631.1 L 856.7 619.4 L 858.9 607.6 L 860.7 595.8 L 862.2 583.9 L 863.2 571.9 L 863.8 560.0 L 864.0 548.0 L 863.8 536.0 L 863.2 524.1 L 862.2 512.1 L 860.7 500.2 L 858.9 488.4 L 856.7 476.6 L 854.1 464.9 L 851.0 453.3 L 847.6 441.9 L 843.8 430.5 L 839.6 419.3 L 835.0 408.2 L 830.1 397.3 L 824.8 386.6 L 819.1 376.0 L 813.1 365.7 L 806.7 355.5 L 800.0 345.6 L 792.9 335.9 L 785.6 326.5" stroke="url(#gold)" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <ellipse cx="614.0" cy="861.8" rx="29.0" ry="10.0" transform="rotate(170.0 614.0 861.8)" fill="url(#gold)"/>
+    <ellipse cx="627.6" cy="903.7" rx="29.0" ry="10.0" transform="rotate(114.0 627.6 903.7)" fill="url(#gold)"/>
+    <ellipse cx="684.4" cy="829.4" rx="29.0" ry="10.0" transform="rotate(156.5 684.4 829.4)" fill="url(#gold)"/>
+    <ellipse cx="707.4" cy="866.9" rx="29.0" ry="10.0" transform="rotate(100.5 707.4 866.9)" fill="url(#gold)"/>
+    <ellipse cx="745.3" cy="781.3" rx="29.0" ry="10.0" transform="rotate(143.0 745.3 781.3)" fill="url(#gold)"/>
+    <ellipse cx="776.5" cy="812.5" rx="29.0" ry="10.0" transform="rotate(87.0 776.5 812.5)" fill="url(#gold)"/>
+    <ellipse cx="793.4" cy="720.4" rx="29.0" ry="10.0" transform="rotate(129.5 793.4 720.4)" fill="url(#gold)"/>
+    <ellipse cx="830.9" cy="743.4" rx="29.0" ry="10.0" transform="rotate(73.5 830.9 743.4)" fill="url(#gold)"/>
+    <ellipse cx="825.8" cy="650.0" rx="29.0" ry="10.0" transform="rotate(116.0 825.8 650.0)" fill="url(#gold)"/>
+    <ellipse cx="867.7" cy="663.6" rx="29.0" ry="10.0" transform="rotate(60.0 867.7 663.6)" fill="url(#gold)"/>
+    <ellipse cx="841.0" cy="573.9" rx="29.0" ry="10.0" transform="rotate(102.5 841.0 573.9)" fill="url(#gold)"/>
+    <ellipse cx="884.8" cy="577.3" rx="29.0" ry="10.0" transform="rotate(46.5 884.8 577.3)" fill="url(#gold)"/>
+    <ellipse cx="837.9" cy="496.4" rx="29.0" ry="10.0" transform="rotate(89.0 837.9 496.4)" fill="url(#gold)"/>
+    <ellipse cx="881.4" cy="489.5" rx="29.0" ry="10.0" transform="rotate(33.0 881.4 489.5)" fill="url(#gold)"/>
+    <ellipse cx="816.9" cy="421.7" rx="29.0" ry="10.0" transform="rotate(75.5 816.9 421.7)" fill="url(#gold)"/>
+    <ellipse cx="857.5" cy="404.9" rx="29.0" ry="10.0" transform="rotate(19.5 857.5 404.9)" fill="url(#gold)"/>
+    <ellipse cx="779.0" cy="354.0" rx="29.0" ry="10.0" transform="rotate(62.0 779.0 354.0)" fill="url(#gold)"/>
+    <ellipse cx="814.6" cy="328.2" rx="29.0" ry="10.0" transform="rotate(6.0 814.6 328.2)" fill="url(#gold)"/>
+    <path d="M 438.8 892.3 L 427.1 889.6 L 415.6 886.5 L 404.1 883.1 L 392.8 879.2 L 381.6 874.9 L 370.5 870.3 L 359.6 865.3 L 348.9 859.9 L 338.4 854.2 L 328.1 848.1 L 318.0 841.7 L 308.1 834.9 L 298.4 827.8 L 289.0 820.4 L 279.9 812.6 L 271.0 804.6 L 262.4 796.2 L 254.1 787.6 L 246.1 778.7 L 238.4 769.5 L 231.1 760.1 L 224.0 750.4 L 217.3 740.5 L 210.9 730.3 L 204.9 720.0 L 199.2 709.4 L 193.9 698.7 L 189.0 687.8 L 184.4 676.7 L 180.2 665.5 L 176.4 654.1 L 173.0 642.7 L 169.9 631.1 L 167.3 619.4 L 165.1 607.6 L 163.3 595.8 L 161.8 583.9 L 160.8 571.9 L 160.2 560.0 L 160.0 548.0 L 160.2 536.0 L 160.8 524.1 L 161.8 512.1 L 163.3 500.2 L 165.1 488.4 L 167.3 476.6 L 169.9 464.9 L 173.0 453.3 L 176.4 441.9 L 180.2 430.5 L 184.4 419.3 L 189.0 408.2 L 193.9 397.3 L 199.2 386.6 L 204.9 376.0 L 210.9 365.7 L 217.3 355.5 L 224.0 345.6 L 231.1 335.9 L 238.4 326.5" stroke="url(#gold)" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <ellipse cx="410.0" cy="861.8" rx="29.0" ry="10.0" transform="rotate(190.0 410.0 861.8)" fill="url(#gold)"/>
+    <ellipse cx="396.4" cy="903.7" rx="29.0" ry="10.0" transform="rotate(246.0 396.4 903.7)" fill="url(#gold)"/>
+    <ellipse cx="339.6" cy="829.4" rx="29.0" ry="10.0" transform="rotate(203.5 339.6 829.4)" fill="url(#gold)"/>
+    <ellipse cx="316.6" cy="866.9" rx="29.0" ry="10.0" transform="rotate(259.5 316.6 866.9)" fill="url(#gold)"/>
+    <ellipse cx="278.7" cy="781.3" rx="29.0" ry="10.0" transform="rotate(217.0 278.7 781.3)" fill="url(#gold)"/>
+    <ellipse cx="247.5" cy="812.5" rx="29.0" ry="10.0" transform="rotate(273.0 247.5 812.5)" fill="url(#gold)"/>
+    <ellipse cx="230.6" cy="720.4" rx="29.0" ry="10.0" transform="rotate(230.5 230.6 720.4)" fill="url(#gold)"/>
+    <ellipse cx="193.1" cy="743.4" rx="29.0" ry="10.0" transform="rotate(286.5 193.1 743.4)" fill="url(#gold)"/>
+    <ellipse cx="198.2" cy="650.0" rx="29.0" ry="10.0" transform="rotate(244.0 198.2 650.0)" fill="url(#gold)"/>
+    <ellipse cx="156.3" cy="663.6" rx="29.0" ry="10.0" transform="rotate(300.0 156.3 663.6)" fill="url(#gold)"/>
+    <ellipse cx="183.0" cy="573.9" rx="29.0" ry="10.0" transform="rotate(257.5 183.0 573.9)" fill="url(#gold)"/>
+    <ellipse cx="139.2" cy="577.3" rx="29.0" ry="10.0" transform="rotate(313.5 139.2 577.3)" fill="url(#gold)"/>
+    <ellipse cx="186.1" cy="496.4" rx="29.0" ry="10.0" transform="rotate(271.0 186.1 496.4)" fill="url(#gold)"/>
+    <ellipse cx="142.6" cy="489.5" rx="29.0" ry="10.0" transform="rotate(327.0 142.6 489.5)" fill="url(#gold)"/>
+    <ellipse cx="207.1" cy="421.7" rx="29.0" ry="10.0" transform="rotate(284.5 207.1 421.7)" fill="url(#gold)"/>
+    <ellipse cx="166.5" cy="404.9" rx="29.0" ry="10.0" transform="rotate(340.5 166.5 404.9)" fill="url(#gold)"/>
+    <ellipse cx="245.0" cy="354.0" rx="29.0" ry="10.0" transform="rotate(298.0 245.0 354.0)" fill="url(#gold)"/>
+    <ellipse cx="209.4" cy="328.2" rx="29.0" ry="10.0" transform="rotate(354.0 209.4 328.2)" fill="url(#gold)"/>
+  </g>
+  <!-- rising star -->
+  <path d="M 512 196 L 524 246 L 574 258 L 524 270 L 512 320 L 500 270 L 450 258 L 500 246 Z" fill="url(#gold)"/>
+  <!-- Π as temple gate: lintel with cornice, two fluted columns, bases -->
+  <rect x="330" y="356" width="364" height="18" rx="3" fill="url(#gold)"/>
+  <rect x="352" y="380" width="320" height="30" rx="3" fill="url(#gold)"/>
+  <rect x="376" y="410" width="48" height="8" fill="url(#gold)"/>
+  <rect x="600" y="410" width="48" height="8" fill="url(#gold)"/>
+  <rect x="384" y="418" width="32" height="258" fill="url(#gold)"/>
+  <rect x="608" y="418" width="32" height="258" fill="url(#gold)"/>
+  <g>
+    <line x1="400" y1="420" x2="400" y2="672" stroke="#0B0B0B" stroke-opacity="0.35" stroke-width="2"/>
+    <line x1="408" y1="420" x2="408" y2="672" stroke="#0B0B0B" stroke-opacity="0.35" stroke-width="2"/>
+    <line x1="416" y1="420" x2="416" y2="672" stroke="#0B0B0B" stroke-opacity="0.35" stroke-width="2"/>
+    <line x1="608" y1="420" x2="608" y2="672" stroke="#0B0B0B" stroke-opacity="0.35" stroke-width="2"/>
+    <line x1="616" y1="420" x2="616" y2="672" stroke="#0B0B0B" stroke-opacity="0.35" stroke-width="2"/>
+    <line x1="624" y1="420" x2="624" y2="672" stroke="#0B0B0B" stroke-opacity="0.35" stroke-width="2"/>
+  </g>
+  <rect x="372" y="676" width="56" height="12" rx="2" fill="url(#gold)"/>
+  <rect x="596" y="676" width="56" height="12" rx="2" fill="url(#gold)"/>
+  <rect x="360" y="690" width="80" height="12" rx="2" fill="url(#gold)"/>
+  <rect x="584" y="690" width="80" height="12" rx="2" fill="url(#gold)"/>
+</svg>
+

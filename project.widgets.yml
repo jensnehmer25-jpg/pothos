@@ -1,0 +1,41 @@
+# Optional: app + tests + WidgetKit extension.
+# Requires the App Groups capability for both targets (paid membership or a
+# Personal Team that supports App Groups). See CAPABILITIES.md.
+#
+#   xcodegen generate --spec project.widgets.yml
+include:
+  - project.yml
+targets:
+  Pothos:
+    entitlements:
+      path: Config/PothosAppGroup.entitlements
+      properties:
+        com.apple.security.application-groups:
+          - group.$(POTHOS_BUNDLE_ID)
+    dependencies:
+      - package: PothosKit
+      - target: PothosWidgets
+  PothosWidgets:
+    type: app-extension
+    platform: iOS
+    sources: [PothosWidgets]
+    dependencies:
+      - package: PothosKit
+    entitlements:
+      path: Config/PothosWidgets.entitlements
+      properties:
+        com.apple.security.application-groups:
+          - group.$(POTHOS_BUNDLE_ID)
+    info:
+      path: PothosWidgets/Info.plist
+      properties:
+        CFBundleDisplayName: PÓTHOS Widgets
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(POTHOS_BUNDLE_ID).widgets
+        MARKETING_VERSION: 1.0.0
+        CURRENT_PROJECT_VERSION: 1
+        TARGETED_DEVICE_FAMILY: 1
+        SKIP_INSTALL: YES

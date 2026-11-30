@@ -1,0 +1,4488 @@
+{
+  "sourceLanguage": "de",
+  "strings": {
+    "1 Minute": {},
+    "1 Stunde": {},
+    "15 Minuten": {},
+    "20 Dimensionen · Radar · Selbsteinschätzung": {},
+    "3–5 Prioritäten für die nächste Woche": {},
+    "5 Minuten": {},
+    "90-Tage-Programm": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "90-day programme"
+          }
+        }
+      }
+    },
+    "90-Tage-Programm abgeschlossen": {},
+    "90-Tage-Programm heute starten": {},
+    "90-Tage-Reflexion": {},
+    "Ab (bestimmt Wochentag / Tag im Monat)": {},
+    "Abbrechen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
+          }
+        }
+      }
+    },
+    "Abend": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Evening"
+          }
+        }
+      }
+    },
+    "Abend-Check-in": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Evening check-in"
+          }
+        }
+      }
+    },
+    "Abendreflexion": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Evening reflection"
+          }
+        }
+      }
+    },
+    "Abgeschlossen": {},
+    "Abgeschlossen am": {},
+    "Abgeschlossene Bücher pro Monat": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Books finished per month"
+          }
+        }
+      }
+    },
+    "Abgeschlossene anzeigen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show completed"
+          }
+        }
+      }
+    },
+    "Abhängig von": {},
+    "Abhängigkeiten": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dependencies"
+          }
+        }
+      }
+    },
+    "Abschließen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Complete"
+          }
+        }
+      }
+    },
+    "Abschließen & reflektieren": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Complete & reflect"
+          }
+        }
+      }
+    },
+    "Activity Index anzeigen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show activity index"
+          }
+        }
+      }
+    },
+    "Aktiv": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Active"
+          }
+        }
+      }
+    },
+    "Aktivitäten nach Lebensbereich": {},
+    "Aktivitäten nach Säule": {},
+    "Aktuell": {},
+    "Aktuell geplant": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Currently scheduled"
+          }
+        }
+      }
+    },
+    "Aktuell gibt es keine Auffälligkeiten in deinen Daten.": {},
+    "Aktuell sind keine Erkenntnisse zur Wiederholung fällig.": {},
+    "Aktuelle Position": {},
+    "Aktuelle Seite": {},
+    "Aktuelle Serie": {},
+    "Aktueller Betrag": {},
+    "Aktueller Wert": {},
+    "Alle Arten": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All types"
+          }
+        }
+      }
+    },
+    "Alle Berechnungen sind hypothetische Szenarien auf Basis deiner Annahmen – keine Prognosen und keine garantierten Ergebnisse. Keine Anlageberatung.": {},
+    "Alle Bereiche": {},
+    "Alle Daten bleiben lokal auf deinem iPhone": {},
+    "Alle Daten löschen …": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete all data …"
+          }
+        }
+      }
+    },
+    "Alle Daten löschen?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete all data?"
+          }
+        }
+      }
+    },
+    "Alle Eigenschaften neu einschätzen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reassess all traits"
+          }
+        }
+      }
+    },
+    "Alle Entscheidungen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All decisions"
+          }
+        }
+      }
+    },
+    "Alle Gewohnheiten": {},
+    "Alle Horizonte": {},
+    "Alle Status": {},
+    "Alle Säulen": {},
+    "Alle Vorlagen sind optional, anpassbar und jederzeit deaktivierbar.": {},
+    "Alles betrachtet": {},
+    "Als Aufgabe übernehmen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adopt as task"
+          }
+        }
+      }
+    },
+    "Als CSV exportieren": {},
+    "Als Markdown exportieren": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export as Markdown"
+          }
+        }
+      }
+    },
+    "Als Markdown teilen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Share as Markdown"
+          }
+        }
+      }
+    },
+    "Als PDF exportieren": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export as PDF"
+          }
+        }
+      }
+    },
+    "Als erledigt markieren": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mark as done"
+          }
+        }
+      }
+    },
+    "Am 31. Dezember.": {},
+    "Am Review-Datum einer Entscheidung.": {},
+    "Am letzten Tag des Monats.": {},
+    "Am letzten Tag des Quartals.": {},
+    "An diesem Tag": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "On this day"
+          }
+        }
+      }
+    },
+    "Analyse": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analysis"
+          }
+        }
+      }
+    },
+    "Analytik": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analytics"
+          }
+        }
+      }
+    },
+    "Anbieter": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Provider"
+          }
+        }
+      }
+    },
+    "Andere Erkenntnisse": {},
+    "Angestrebt": {},
+    "Anlass der Änderung (optional)": {},
+    "Annehmen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Accept"
+          }
+        }
+      }
+    },
+    "Ansehen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "View"
+          }
+        }
+      }
+    },
+    "Ansicht": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "View"
+          }
+        }
+      }
+    },
+    "Anstehende Meilensteine": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Upcoming milestones"
+          }
+        }
+      }
+    },
+    "Anwendungsmöglichkeiten": {},
+    "App-Sperre aktivieren": {},
+    "App-Version": {},
+    "Apple Health": {},
+    "Apple Health (optional)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple Health (optional)"
+          }
+        }
+      }
+    },
+    "Apple Health ist auf diesem Gerät nicht verfügbar.": {},
+    "Archiv": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Archive"
+          }
+        }
+      }
+    },
+    "Archivieren": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Archive"
+          }
+        }
+      }
+    },
+    "Archiviert": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Archived"
+          }
+        }
+      }
+    },
+    "Art": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Type"
+          }
+        }
+      }
+    },
+    "Auf diesem Gerät ist kein Code bzw. keine Biometrie eingerichtet.": {},
+    "Aufgabe": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Task"
+          }
+        }
+      }
+    },
+    "Aufgabe angelegt.": {},
+    "Aufgabe daraus erstellen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Create task"
+          }
+        }
+      }
+    },
+    "Aufgaben": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tasks"
+          }
+        }
+      }
+    },
+    "Aus Vorlage wählen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose from template"
+          }
+        }
+      }
+    },
+    "Ausblenden": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hide"
+          }
+        }
+      }
+    },
+    "Ausdauer": {},
+    "Ausgang": {},
+    "Ausgangs- → Zielwert": {},
+    "Ausgangswert": {},
+    "Ausgangszustand": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Baseline"
+          }
+        }
+      }
+    },
+    "Auswählen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select"
+          }
+        }
+      }
+    },
+    "Automatisch aggregiert": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatically aggregated"
+          }
+        }
+      }
+    },
+    "Automatisch sperren nach": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auto-lock after"
+          }
+        }
+      }
+    },
+    "Automatisches lokales Backup (täglich)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatic local backup (daily)"
+          }
+        }
+      }
+    },
+    "Autor": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Author"
+          }
+        }
+      }
+    },
+    "Backup": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Backup"
+          }
+        }
+      }
+    },
+    "Backup & Wiederherstellung": {},
+    "Backup importieren …": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Import backup …"
+          }
+        }
+      }
+    },
+    "Bearbeiten": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edit"
+          }
+        }
+      }
+    },
+    "Bedeutung": {},
+    "Befinden": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mood"
+          }
+        }
+      }
+    },
+    "Beginnt am": {},
+    "Begonnen": {},
+    "Begonnen am": {},
+    "Begründung": {},
+    "Begründung / beobachtetes Verhalten": {},
+    "Beispieldaten": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sample data"
+          }
+        }
+      }
+    },
+    "Beispieldaten importieren": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Import sample data"
+          }
+        }
+      }
+    },
+    "Beispieldaten wurden hinzugefügt. Sie sind mit [Beispiel] markiert und können jederzeit entfernt werden.": {},
+    "Belege, Feedback, Kennzahlen": {},
+    "Benachrichtigungen erlauben": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allow notifications"
+          }
+        }
+      }
+    },
+    "Benachrichtigungen erlaubt": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notifications allowed"
+          }
+        }
+      }
+    },
+    "Benachrichtigungen sind in iOS deaktiviert. Die App funktioniert trotzdem vollständig.": {},
+    "Benutzerdefinierter Zeitraum": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Custom period"
+          }
+        }
+      }
+    },
+    "Benötigtes Kapital (hypothetisch)": {},
+    "Beobachtbare Verhaltensindikatoren": {},
+    "Berechnung": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Calculation"
+          }
+        }
+      }
+    },
+    "Bereich": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Section"
+          }
+        }
+      }
+    },
+    "Bereich hinzufügen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add area"
+          }
+        }
+      }
+    },
+    "Beruf": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Profession"
+          }
+        }
+      }
+    },
+    "Berufliche Ausrichtung": {},
+    "Berufliche Ziele": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Professional goals"
+          }
+        }
+      }
+    },
+    "Beschreibung": {},
+    "Beschreibung (optional)": {},
+    "Bestätigung falsch – nichts wurde gelöscht.": {},
+    "Betrachtet": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reviewed"
+          }
+        }
+      }
+    },
+    "Betroffene Gewohnheiten (leer = alle)": {},
+    "Betroffene Ziele": {},
+    "Bewusst ausgelassene Tage zählen weder als Erfolg noch als Misserfolg.": {},
+    "Bewusst auslassen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Consciously skip"
+          }
+        }
+      }
+    },
+    "Bewusst auslassen (neutral)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Consciously skip (neutral)"
+          }
+        }
+      }
+    },
+    "Bibliothek": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Library"
+          }
+        }
+      }
+    },
+    "Bilanz": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Balance"
+          }
+        }
+      }
+    },
+    "Bilder": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Images"
+          }
+        }
+      }
+    },
+    "Bilder hinzufügen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add images"
+          }
+        }
+      }
+    },
+    "Bildung": {},
+    "Bis": {},
+    "Bitte wählen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Please choose"
+          }
+        }
+      }
+    },
+    "Buch": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Book"
+          }
+        }
+      }
+    },
+    "Buch hinzufügen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add book"
+          }
+        }
+      }
+    },
+    "Buch inklusive Notizen und Sessions löschen?": {},
+    "Buch löschen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete book"
+          }
+        }
+      }
+    },
+    "Buch nicht gefunden": {},
+    "Buchsuche (optional, online)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Book search (optional, online)"
+          }
+        }
+      }
+    },
+    "Bücher": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Books"
+          }
+        }
+      }
+    },
+    "Bücher aus der Bibliothek": {},
+    "Charakter": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Character"
+          }
+        }
+      }
+    },
+    "Charaktereigenschaft des Tages": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trait of the day"
+          }
+        }
+      }
+    },
+    "Charaktereigenschaften": {},
+    "Charakterentwicklung": {},
+    "Charakterentwicklung (Selbsteinschätzung)": {},
+    "Charakterübungen": {},
+    "Check-in-Verlauf": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check-in history"
+          }
+        }
+      }
+    },
+    "Check-ins dieses Tages": {},
+    "Chronik": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chronicle"
+          }
+        }
+      }
+    },
+    "Contra": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Con"
+          }
+        }
+      }
+    },
+    "Cover entfernen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove cover"
+          }
+        }
+      }
+    },
+    "Cover wählen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose cover"
+          }
+        }
+      }
+    },
+    "Current Self": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Current self"
+          }
+        }
+      }
+    },
+    "Current Self → Future Self": {},
+    "Current → Future": {},
+    "Darstellung": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appearance"
+          }
+        }
+      }
+    },
+    "Das bisherige Programm bleibt in der Historie erhalten.": {},
+    "Dashboard": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dashboard"
+          }
+        }
+      }
+    },
+    "Daten": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Data"
+          }
+        }
+      }
+    },
+    "Daten, Backup & Export": {},
+    "Datenschutz": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Privacy"
+          }
+        }
+      }
+    },
+    "Datenschutz & Sperre": {},
+    "Datum": {},
+    "Dauer": {},
+    "Deep Work (Minuten)": {},
+    "Define Your Destiny": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Define Your Destiny"
+          }
+        }
+      }
+    },
+    "Definiere bis zu drei Prioritäten – im Morgen-Check-in oder direkt hier.": {},
+    "Definition": {},
+    "Dein Onboarding ist noch nicht abgeschlossen. Du kannst dort weitermachen, wo du aufgehört hast.": {},
+    "Dein persönliches Bekenntnis": {},
+    "Dein persönliches Bekenntnis. Übernimm den Entwurf, passe ihn an oder schreibe dein eigenes.": {},
+    "Deine Antworten werden versioniert. So kannst du später nachvollziehen, wie sich deine Identität und dein Weltbild verändert haben.": {},
+    "Deine Bibliothek ist leer": {},
+    "Deine Daten wurden nicht verändert. Starte die App neu. Bleibt der Fehler bestehen, findest du in INSTALLATION.md Hinweise zur Wiederherstellung aus einem Backup.": {},
+    "Deine Morgen- und Abendrituale erscheinen hier.": {},
+    "Der Fortschritt liegt deutlich unter dem zeitlich erwarteten Stand.": {},
+    "Der Index misst ausschließlich dokumentierte Aktivitäten – nicht deinen Wert oder deine Persönlichkeit.": {},
+    "Der Mentor wertet ausschließlich deine lokal erfassten Daten nach transparenten Regeln aus. Die vier Perspektiven sind moderne, philosophisch inspirierte Betrachtungsweisen – keine Zitate oder Simulationen historischer Personen.": {},
+    "Details": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Details"
+          }
+        }
+      }
+    },
+    "Details (optional)": {},
+    "Die Bücher werden ohne ISBN, Ausgabe oder Seitenzahl angelegt – ergänze sie aus deiner Ausgabe oder per Buchsuche.": {},
+    "Die Datenbank konnte nicht geöffnet werden": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The database could not be opened"
+          }
+        }
+      }
+    },
+    "Die Sperre schützt die Oberfläche. Gespeicherte Daten sind durch die iOS-Datenverschlüsselung geschützt (Gerätecode erforderlich) – eine zusätzliche App-eigene Verschlüsselung findet nicht statt.": {},
+    "Die drei wichtigsten Ziele": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The three most important goals"
+          }
+        }
+      }
+    },
+    "Dient dem Ziel": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Serves the goal"
+          }
+        }
+      }
+    },
+    "Dient dem langfristigen Ziel": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Serves the long-term goal"
+          }
+        }
+      }
+    },
+    "Diese Angaben sind eine editierbare Ausgangskonfiguration.": {},
+    "Diese Fassung wiederherstellen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restore this version"
+          }
+        }
+      }
+    },
+    "Diese Verknüpfung würde einen Kreislauf erzeugen und wurde nicht übernommen.": {},
+    "Diese Woche": {},
+    "Distanz": {},
+    "Dokumentiere bedeutende Entscheidungen, um später Erwartung und Ergebnis zu vergleichen.": {},
+    "Dokumentierte Aktivitäten (30 Tage)": {},
+    "Dokumentierte Erkenntnisse": {},
+    "Domänen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Domains"
+          }
+        }
+      }
+    },
+    "Dringlichkeit": {},
+    "Du hast deinen Tag bewusst abgeschlossen. Ruhe ist Teil der Disziplin.": {},
+    "Du kannst das Löschen kurz danach rückgängig machen. Alternativ: archivieren.": {},
+    "Eigene Erinnerungen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Custom reminders"
+          }
+        }
+      }
+    },
+    "Eigene Herausforderung": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Custom challenge"
+          }
+        }
+      }
+    },
+    "Eigener Horizont": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Custom horizon"
+          }
+        }
+      }
+    },
+    "Eigener Wert": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Custom value"
+          }
+        }
+      }
+    },
+    "Eigenschaft": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trait"
+          }
+        }
+      }
+    },
+    "Ein Gedanke pro Absatz. Formuliere in der Ich-Form und im Präsens.": {},
+    "Ein unvollkommener Tag ist eine Information, kein Urteil. Was du heute erkannt hast, macht morgen leichter.": {},
+    "Eine strukturierte Einführung in die Philosophie von PÓTHOS.": {},
+    "Einfluss auf andere Bereiche": {},
+    "Eingezahlt": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contributed"
+          }
+        }
+      }
+    },
+    "Einheit (z. B. Bücher, km, €)": {},
+    "Einordnung": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Classification"
+          }
+        }
+      }
+    },
+    "Einschätzung": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Assessment"
+          }
+        }
+      }
+    },
+    "Einschätzung sichern": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save assessment"
+          }
+        }
+      }
+    },
+    "Einstellungen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings"
+          }
+        }
+      }
+    },
+    "Eintrag entfernen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove entry"
+          }
+        }
+      }
+    },
+    "Eintrag für ein Datum erfassen": {},
+    "Ende des Buches erreicht": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "End of book reached"
+          }
+        }
+      }
+    },
+    "Endgültig löschen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete permanently"
+          }
+        }
+      }
+    },
+    "Energie": {},
+    "Energie (60 Tage)": {},
+    "Energielevel": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Energy level"
+          }
+        }
+      }
+    },
+    "Entnahmerate": {},
+    "Entscheide bewusst: fortsetzen, anpassen oder einstellen. Statusänderungen nimmst du im Ziel selbst vor.": {},
+    "Entscheidung": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Decision"
+          }
+        }
+      }
+    },
+    "Entscheidungen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Decisions"
+          }
+        }
+      }
+    },
+    "Entscheidungsjournal": {},
+    "Entscheidungsmatrix – Kriterien & Gewichte": {},
+    "Entscheidungstitel": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Decision title"
+          }
+        }
+      }
+    },
+    "Entsperren": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unlock"
+          }
+        }
+      }
+    },
+    "Entsprach das Ergebnis der Erwartung?": {},
+    "Entwicklung": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Development"
+          }
+        }
+      }
+    },
+    "Entwicklungsmaßnahmen": {},
+    "Entwurf sichern": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save draft"
+          }
+        }
+      }
+    },
+    "Erfahrungen": {},
+    "Erfassung": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tracking"
+          }
+        }
+      }
+    },
+    "Erfolg": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Achievement"
+          }
+        }
+      }
+    },
+    "Erfolg dokumentieren": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Document achievement"
+          }
+        }
+      }
+    },
+    "Erfolge": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Achievements"
+          }
+        }
+      }
+    },
+    "Erfolgsjournal": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Achievement journal"
+          }
+        }
+      }
+    },
+    "Erfolgskriterium": {},
+    "Erfordert die HealthKit-Capability (siehe CAPABILITIES.md). Daten werden nur gelesen, nachdem du zugestimmt hast.": {},
+    "Erfüllte verknüpfte Gewohnheiten": {},
+    "Ergebnisse": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Results"
+          }
+        }
+      }
+    },
+    "Erinnerung": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reminder"
+          }
+        }
+      }
+    },
+    "Erinnerung hinzufügen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add reminder"
+          }
+        }
+      }
+    },
+    "Erinnerungen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reminders"
+          }
+        }
+      }
+    },
+    "Erinnerungen erscheinen mit der Zeit": {},
+    "Erkannte Denkfehler / Muster": {},
+    "Erkenntnis": {},
+    "Erkenntnis festhalten": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capture insight"
+          }
+        }
+      }
+    },
+    "Erkenntnisse": {},
+    "Erledigt": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Done"
+          }
+        }
+      }
+    },
+    "Erledigte anzeigen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show completed"
+          }
+        }
+      }
+    },
+    "Erneut betrachten": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Revisit"
+          }
+        }
+      }
+    },
+    "Erneut versuchen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try again"
+          }
+        }
+      }
+    },
+    "Erreicht": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reached"
+          }
+        }
+      }
+    },
+    "Erreichte Meilensteine": {},
+    "Erscheinungsbild": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appearance"
+          }
+        }
+      }
+    },
+    "Erscheinungsjahr": {},
+    "Ersetzen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Replace"
+          }
+        }
+      }
+    },
+    "Erste Selbsteinschätzung": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "First self-assessment"
+          }
+        }
+      }
+    },
+    "Erstellt": {},
+    "Erwartet": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Expected"
+          }
+        }
+      }
+    },
+    "Erwartete Rendite p. a.": {},
+    "Es wurde möglicherweise gelöscht.": {},
+    "Export fehlgeschlagen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export failed"
+          }
+        }
+      }
+    },
+    "Exportiere regelmäßig ein Backup in die Dateien-App oder iCloud Drive – besonders vor App-Updates. Vor jedem Import wird automatisch eine Sicherung erstellt.": {},
+    "Face ID, App-Switcher, Finanzen": {},
+    "Favorit": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Favourite"
+          }
+        }
+      }
+    },
+    "Fehlerhaft": {},
+    "Fertig": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Done"
+          }
+        }
+      }
+    },
+    "Filter zurücksetzen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reset filters"
+          }
+        }
+      }
+    },
+    "Finanzdaten anzeigen": {},
+    "Finanzdaten sind geschützt": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Financial data is protected"
+          }
+        }
+      }
+    },
+    "Finanzdaten zusätzlich schützen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Additionally protect finance data"
+          }
+        }
+      }
+    },
+    "Finanzen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finance"
+          }
+        }
+      }
+    },
+    "Finanzielle Unabhängigkeit": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Financial independence"
+          }
+        }
+      }
+    },
+    "Finanzielle Ziele": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Financial goals"
+          }
+        }
+      }
+    },
+    "Finanzziel": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Financial goal"
+          }
+        }
+      }
+    },
+    "Finanzziel hinzufügen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add financial goal"
+          }
+        }
+      }
+    },
+    "Fokus": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Focus"
+          }
+        }
+      }
+    },
+    "Fokus der Phase": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phase focus"
+          }
+        }
+      }
+    },
+    "Fokus-Modi und iOS-Einstellungen können die Zustellung beeinflussen. iOS erlaubt höchstens 64 geplante Benachrichtigungen; PÓTHOS plant die nächsten Termine automatisch neu.": {},
+    "Format": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Format"
+          }
+        }
+      }
+    },
+    "Fortschritt": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Progress"
+          }
+        }
+      }
+    },
+    "Fortschritt (manuell)": {},
+    "Fortschritt aktiver Ziele (%)": {},
+    "Fortschritt aktualisieren": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Update progress"
+          }
+        }
+      }
+    },
+    "Fortschritt: Zielwert → Meilensteine → Unterziele → manuell. Bei sinkenden Zielen (z. B. Gewicht) einfach einen niedrigeren Zielwert eintragen.": {},
+    "Fortschrittsverlauf": {},
+    "Fortsetzen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continue"
+          }
+        }
+      }
+    },
+    "Foundation · Expansion · Mastery": {},
+    "Frequenz": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Frequency"
+          }
+        }
+      }
+    },
+    "Frühere Fassungen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Previous versions"
+          }
+        }
+      }
+    },
+    "Fundament": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Foundation"
+          }
+        }
+      }
+    },
+    "Future Self": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Future self"
+          }
+        }
+      }
+    },
+    "Fällig am": {},
+    "Fällige Aufgaben": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Due tasks"
+          }
+        }
+      }
+    },
+    "Füge Bücher hinzu oder übernimm die kuratierte Startbibliothek in den Einstellungen.": {},
+    "Für Mitarbeitergespräch / Bewerbung exportieren (Markdown)": {},
+    "Für die Gantt-Darstellung braucht ein Ziel ein Zieldatum.": {},
+    "Gantt": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gantt"
+          }
+        }
+      }
+    },
+    "Geburtsdatum": {},
+    "Geburtsdatum (für Alter je Zeithorizont)": {},
+    "Gefilterte Einträge als Markdown exportieren": {},
+    "Gefährdet": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "At risk"
+          }
+        }
+      }
+    },
+    "Gefühlte Intensität": {},
+    "Gelesene Seiten": {},
+    "Gelöscht": {},
+    "Gemeistert": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mastered"
+          }
+        }
+      }
+    },
+    "Gemeisterte Herausforderungen": {},
+    "Geplante Benachrichtigungen": {},
+    "Geplante Wiederholung": {},
+    "Geringer Aufwand": {},
+    "Gerätecode": {},
+    "Gesamtdauer": {},
+    "Geschätzte Wahrscheinlichkeit": {},
+    "Geschätzter Aufwand": {},
+    "Gestern": {},
+    "Gewichte 0–5. Der Score ist ein nachvollziehbarer Vorschlag; deine manuelle Reihenfolge im Portfolio bleibt maßgeblich.": {},
+    "Gewichtetes Scoring & Vorschläge": {},
+    "Gewichtung 1–5 = persönliche Bedeutung. Archivierte Bereiche bleiben in der Historie erhalten.": {},
+    "Gewichtung und Struktur": {},
+    "Gewichtungen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Weights"
+          }
+        }
+      }
+    },
+    "Gewohnheit": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Habit"
+          }
+        }
+      }
+    },
+    "Gewohnheit daraus ableiten": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Derive habit"
+          }
+        }
+      }
+    },
+    "Gewohnheit nicht gefunden": {},
+    "Gewohnheit und alle Einträge löschen?": {},
+    "Gewohnheiten": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Habits"
+          }
+        }
+      }
+    },
+    "Gewohnheiten heute": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Habits today"
+          }
+        }
+      }
+    },
+    "Gewohnheiten – Erfüllungsquote (%)": {},
+    "Gewählte Option": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chosen option"
+          }
+        }
+      }
+    },
+    "Gewünschte Entwicklung": {},
+    "Gib LÖSCHEN ein, um alle Daten zu entfernen. Eine Sicherung wird vorher lokal abgelegt.": {},
+    "Goal Portfolio": {},
+    "Grund": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reason"
+          }
+        }
+      }
+    },
+    "Grundsätze": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Principles"
+          }
+        }
+      }
+    },
+    "Gute Entscheidungen können schlecht ausgehen – und umgekehrt. Bewerte beides getrennt, um Muster und Denkfehler zu erkennen.": {},
+    "Gute Nacht": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good night"
+          }
+        }
+      }
+    },
+    "Guten Abend": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good evening"
+          }
+        }
+      }
+    },
+    "Guten Morgen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good morning"
+          }
+        }
+      }
+    },
+    "Guten Tag": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good afternoon"
+          }
+        }
+      }
+    },
+    "Gültige Datensätze": {},
+    "Habe ich meine Versprechen an mich selbst eingehalten?": {},
+    "Habe ich meine wichtigsten Tagesziele erreicht?": {},
+    "Halte Gedanken, Meilensteine, Erfolge und Rückschläge fest.": {},
+    "Halte zu jeder Frage fest, welche Fähigkeiten, Ressourcen, Gewohnheiten und Entscheidungen noch erforderlich sind.": {},
+    "Handlung ableiten": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Derive action"
+          }
+        }
+      }
+    },
+    "Herausforderung": {},
+    "Herausforderung der Woche": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Challenge of the week"
+          }
+        }
+      }
+    },
+    "Herausforderung des Tages": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Challenge of the day"
+          }
+        }
+      }
+    },
+    "Herausforderungen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Challenges"
+          }
+        }
+      }
+    },
+    "Heute": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Today"
+          }
+        }
+      }
+    },
+    "Heute – Current Self": {},
+    "Heutige Einschätzung": {},
+    "Hier erscheint, was du vor einem Monat, drei Monaten oder Jahren gedacht, geplant und erreicht hast.": {},
+    "Hierarchie": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hierarchy"
+          }
+        }
+      }
+    },
+    "Hindernisse": {},
+    "Hinterlege dein Geburtsdatum in den Einstellungen, um dein Alter je Zeithorizont zu sehen.": {},
+    "Hinweis": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Note"
+          }
+        }
+      }
+    },
+    "Hinzufügen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add"
+          }
+        }
+      }
+    },
+    "Historie": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "History"
+          }
+        }
+      }
+    },
+    "Historie der Vorgaben": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Target history"
+          }
+        }
+      }
+    },
+    "Hypothetisches Szenario mit konstanten Annahmen. Tatsächliche Renditen schwanken und können negativ sein.": {},
+    "Höchstens": {},
+    "ISBN": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ISBN"
+          }
+        }
+      }
+    },
+    "ISBN-Barcode scannen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scan ISBN barcode"
+          }
+        }
+      }
+    },
+    "Ideen, Zitate, Modelle, Prinzipien – alles, was dein Denken prägt.": {},
+    "Identität": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Identity"
+          }
+        }
+      }
+    },
+    "Import prüfen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Review import"
+          }
+        }
+      }
+    },
+    "Impuls": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impulse"
+          }
+        }
+      }
+    },
+    "In 15 Minuten erinnern": {},
+    "In Open Library suchen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search Open Library"
+          }
+        }
+      }
+    },
+    "In Wissensdatenbank übernehmen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add to knowledge base"
+          }
+        }
+      }
+    },
+    "In iOS deaktiviert": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disabled in iOS"
+          }
+        }
+      }
+    },
+    "Indikatoren": {},
+    "Inflation p. a.": {},
+    "Inhalt": {},
+    "Interessen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Interests"
+          }
+        }
+      }
+    },
+    "Investments": {},
+    "Jahr": {},
+    "Jahresbericht ansehen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "View annual report"
+          }
+        }
+      }
+    },
+    "Jahresreview bearbeiten": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edit annual review"
+          }
+        }
+      }
+    },
+    "Jetzt fällig": {},
+    "Jetzt lokales Backup erstellen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Create local backup now"
+          }
+        }
+      }
+    },
+    "Journal": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Journal"
+          }
+        }
+      }
+    },
+    "Journaleintrag": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Journal entry"
+          }
+        }
+      }
+    },
+    "Jährliche Lebenshaltungskosten": {},
+    "Kalender": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Calendar"
+          }
+        }
+      }
+    },
+    "Kalender (26 Wochen)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Calendar (26 weeks)"
+          }
+        }
+      }
+    },
+    "Kalender-Heatmap": {},
+    "Kapital = jährliche Kosten ÷ Entnahmerate. Eine vereinfachte Faustregel.": {},
+    "Karriere & Führung": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Career & leadership"
+          }
+        }
+      }
+    },
+    "Kategorie": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Category"
+          }
+        }
+      }
+    },
+    "Kein Buch gefunden.": {},
+    "Kein Buch in Arbeit. Wähle eines in der Bibliothek.": {},
+    "Kein Konto, keine Werbung, kein Tracking": {},
+    "Kein Morgen-Check-in": {},
+    "Kein Ziel": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No goal"
+          }
+        }
+      }
+    },
+    "Kein nächster Schritt definiert.": {},
+    "Keine": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "None"
+          }
+        }
+      }
+    },
+    "Keine Abendreflexion": {},
+    "Keine Daten in diesem Jahr.": {},
+    "Keine Einträge": {},
+    "Keine Hinweise": {},
+    "Keine Treffer. Du kannst das Buch manuell eingeben.": {},
+    "Keine Ziele in dieser Ansicht": {},
+    "Keine Ziele mit Zieldatum": {},
+    "Keine aktiven Gewohnheiten": {},
+    "Keine aktiven Ziele im Lebensbereich Karriere.": {},
+    "Keine offenen Meilensteine.": {},
+    "Keine weitere Wiederholung": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No further review"
+          }
+        }
+      }
+    },
+    "Keine Übertragung von Journal- oder Finanzdaten": {},
+    "Kennzahlen": {},
+    "Kompetenz": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Competency"
+          }
+        }
+      }
+    },
+    "Kompetenz hinzufügen": {},
+    "Kompetenzen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Competencies"
+          }
+        }
+      }
+    },
+    "Kompetenzen, Erfolge, Weiterbildung": {},
+    "Konkrete Nachweise": {},
+    "Konkrete Umsetzungsschritte": {},
+    "Kontext": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Context"
+          }
+        }
+      }
+    },
+    "Kraft": {},
+    "Kriterium": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Criterion"
+          }
+        }
+      }
+    },
+    "Kritische Einordnung": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Critical note"
+          }
+        }
+      }
+    },
+    "Kuratierte Startbibliothek (23 Bücher)": {},
+    "Kuratierte Startbibliothek ergänzen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add curated starter library"
+          }
+        }
+      }
+    },
+    "Körper": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Body"
+          }
+        }
+      }
+    },
+    "Körper & Geist": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Body & mind"
+          }
+        }
+      }
+    },
+    "Körpergewicht": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Body weight"
+          }
+        }
+      }
+    },
+    "Körperliche Entwicklung": {},
+    "Körperwerte": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Body data"
+          }
+        }
+      }
+    },
+    "Körperwerte erfassen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Log body data"
+          }
+        }
+      }
+    },
+    "Langfristige Ziele": {},
+    "Langfristiger Nutzen": {},
+    "Lebensbereich": {},
+    "Lebensbereiche": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Life areas"
+          }
+        }
+      }
+    },
+    "Lebenslang": {},
+    "Lebensvision & Future Self": {},
+    "Leeren": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear"
+          }
+        }
+      }
+    },
+    "Lege ein Ziel an und verknüpfe es mit deiner Vision.": {},
+    "Lege eine Vision an und verknüpfe Jahres-, Quartals- und Wochenziele als Unterziele.": {},
+    "Lege eine eigene Gewohnheit an oder übernimm die Startgewohnheiten in den Einstellungen.": {},
+    "Leitmotiv": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Motto"
+          }
+        }
+      }
+    },
+    "Lesedauer": {},
+    "Lesen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reading"
+          }
+        }
+      }
+    },
+    "Lesesession": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reading session"
+          }
+        }
+      }
+    },
+    "Lesestatus": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reading status"
+          }
+        }
+      }
+    },
+    "Lesetage": {},
+    "Lesezeit": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reading time"
+          }
+        }
+      }
+    },
+    "Lesezeit (Minuten)": {},
+    "Letzte Einträge": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recent entries"
+          }
+        }
+      }
+    },
+    "Letzte Option entfernen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove last option"
+          }
+        }
+      }
+    },
+    "Liquidität": {},
+    "Literatur": {},
+    "Lokal, offline, ohne Konto, ohne Tracking. Details in PRIVACY.md.": {},
+    "Lokale Backups": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Local backups"
+          }
+        }
+      }
+    },
+    "Lokale Backups liegen im App-Container und sind Teil der iPhone-Sicherung (iCloud/Finder). Bei Verlust des Geräts helfen nur exportierte Backups.": {},
+    "LÖSCHEN eingeben": {},
+    "Längste Serie": {},
+    "Löschen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete"
+          }
+        }
+      }
+    },
+    "Lücken-Analyse sichern": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save gap analysis"
+          }
+        }
+      }
+    },
+    "Manifest": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Manifesto"
+          }
+        }
+      }
+    },
+    "Manifest anzeigen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show manifesto"
+          }
+        }
+      }
+    },
+    "Manuell eingeben": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter manually"
+          }
+        }
+      }
+    },
+    "Matrix-Score = gewichtete Bewertung 0–100. Er unterstützt das Denken, ersetzt aber nicht dein Urteil.": {},
+    "Maßnahmen": {},
+    "Medien": {},
+    "Meilenstein": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Milestone"
+          }
+        }
+      }
+    },
+    "Meilensteine": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Milestones"
+          }
+        }
+      }
+    },
+    "Meilensteine werden mitgelöscht, Unterziele bleiben erhalten. Alternativ: Status „Verworfen“ (Archiv).": {},
+    "Mein Manifest": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "My manifesto"
+          }
+        }
+      }
+    },
+    "Meine Identität": {},
+    "Meine Mission für heute": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "My mission for today"
+          }
+        }
+      }
+    },
+    "Meine Werte": {},
+    "Mentor": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mentor"
+          }
+        }
+      }
+    },
+    "Mentor aktiv": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mentor active"
+          }
+        }
+      }
+    },
+    "Messbares Erfolgskriterium": {},
+    "Messung": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Measurement"
+          }
+        }
+      }
+    },
+    "Metadaten": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Metadata"
+          }
+        }
+      }
+    },
+    "Min.": {},
+    "Mindestens eine Abhängigkeit ist noch nicht abgeschlossen.": {},
+    "Modelle": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Models"
+          }
+        }
+      }
+    },
+    "Modus": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mode"
+          }
+        }
+      }
+    },
+    "Mon.": {},
+    "Monate": {},
+    "Monatliche Ausgaben (optional)": {},
+    "Monatliche Sparrate": {},
+    "Monatlicher Beitrag": {},
+    "Montag": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Monday"
+          }
+        }
+      }
+    },
+    "Morgen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Morning"
+          }
+        }
+      }
+    },
+    "Morgen- und Abendrituale": {},
+    "Morgen-Check-in": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Morning check-in"
+          }
+        }
+      }
+    },
+    "Morgenritual": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Morning ritual"
+          }
+        }
+      }
+    },
+    "Mut, Disziplin, Strategie, Intellekt …": {},
+    "Möchtest du das Buch als abgeschlossen markieren?": {},
+    "Nach Lebensbereichen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "By life area"
+          }
+        }
+      }
+    },
+    "Nachweis": {},
+    "Nachweise": {},
+    "Name": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Name"
+          }
+        }
+      }
+    },
+    "Name (z. B. 2-Jahres-Ziele)": {},
+    "Name, Geburtsdatum, Position": {},
+    "Nettovermögen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Net worth"
+          }
+        }
+      }
+    },
+    "Netzwerk nur für die optionale Buchsuche": {},
+    "Neu starten": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restart"
+          }
+        }
+      }
+    },
+    "Neue Aufgabe": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New task"
+          }
+        }
+      }
+    },
+    "Neue Fassung sichern": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save new version"
+          }
+        }
+      }
+    },
+    "Neue Monatsprioritäten": {},
+    "Neue Option": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New option"
+          }
+        }
+      }
+    },
+    "Neuer Bereich": {},
+    "Neuer Meilenstein": {},
+    "Neues Buch": {},
+    "Neues Kriterium": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New criterion"
+          }
+        }
+      }
+    },
+    "Nicht heute": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not today"
+          }
+        }
+      }
+    },
+    "Nimm dir Zeit. Beantworte, was sich heute klar anfühlt – den Rest kannst du jederzeit ergänzen. Jede gespeicherte Fassung bleibt im Verlauf erhalten.": {},
+    "Noch kein manuelles Backup": {},
+    "Noch keine Check-ins": {},
+    "Noch keine Einträge vorhanden.": {},
+    "Noch keine Entscheidungen": {},
+    "Noch keine Erinnerungen": {},
+    "Noch keine Erkenntnisse": {},
+    "Noch keine Roadmap": {},
+    "Noch keine Selbsteinschätzung": {},
+    "Noch keine Trainings erfasst.": {},
+    "Noch keine persönliche Definition.": {},
+    "Noch nicht beschrieben – tippe, um dein zukünftiges Ich zu formulieren.": {},
+    "Nominal": {},
+    "Notiz": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Note"
+          }
+        }
+      }
+    },
+    "Notiz, Zitat oder Erkenntnis": {},
+    "Notizen": {},
+    "Nur Favoriten": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Favourites only"
+          }
+        }
+      }
+    },
+    "Nur auf Wunsch. Beispieldaten werden getrennt von deinen eigenen Daten verwaltet.": {},
+    "Nächste Handlung mit hoher Wirkung": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Next high-impact action"
+          }
+        }
+      }
+    },
+    "Nächste Wiederholung": {},
+    "Nächster Schritt": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Next step"
+          }
+        }
+      }
+    },
+    "Nächster konkreter Schritt": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Next concrete step"
+          }
+        }
+      }
+    },
+    "OK": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        }
+      }
+    },
+    "Objektiv erfasste Aktivitäten – getrennt von deiner Selbsteinschätzung. Aktivität ist kein automatischer Nachweis von Charakter.": {},
+    "Offen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open"
+          }
+        }
+      }
+    },
+    "Offen und erreicht": {},
+    "Ohne Erlaubnis funktioniert die App weiterhin vollständig.": {},
+    "Ohne Schritt": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No next step"
+          }
+        }
+      }
+    },
+    "Onboarding": {},
+    "Online-Buchsuche (Open Library)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Online book search (Open Library)"
+          }
+        }
+      }
+    },
+    "Option": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Option"
+          }
+        }
+      }
+    },
+    "Optional": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Optional"
+          }
+        }
+      }
+    },
+    "Optionale Wiederholung, um ältere Erkenntnisse erneut zu reflektieren.": {},
+    "Optionen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Options"
+          }
+        }
+      }
+    },
+    "Organisation": {},
+    "Pause": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pause"
+          }
+        }
+      }
+    },
+    "Pause planen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plan a pause"
+          }
+        }
+      }
+    },
+    "Pausen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pauses"
+          }
+        }
+      }
+    },
+    "Pausen & Regeneration": {},
+    "Pausentage sind Teil langfristiger Leistungsfähigkeit. Sie erzeugen keine negativen Statistiken und unterbrechen keine Serien.": {},
+    "Pausieren": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pause"
+          }
+        }
+      }
+    },
+    "Person": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Person"
+          }
+        }
+      }
+    },
+    "Persönliche Ausarbeitung": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Personal elaboration"
+          }
+        }
+      }
+    },
+    "Persönliche Bedeutung": {},
+    "Persönliche Bewertung": {},
+    "Persönliche Definition": {},
+    "Persönliche Erfahrungen": {},
+    "Persönliche Motivation – warum ist mir das wichtig?": {},
+    "Persönliche Notiz": {},
+    "Persönliche Werte": {},
+    "Persönliche Zusammenfassung": {},
+    "Persönlicher Geschäftsbericht · PDF & Markdown": {},
+    "Persönlicher Kontext": {},
+    "Persönlicher Mentor": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Personal mentor"
+          }
+        }
+      }
+    },
+    "Persönlicher Zielwert": {},
+    "Persönliches Leitmotiv": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Personal motto"
+          }
+        }
+      }
+    },
+    "Phase 1 – Foundation (Tag 1–30)\nPhase 2 – Expansion (Tag 31–60)\nPhase 3 – Mastery (Tag 61–90)": {},
+    "Philosophische Säule": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Philosophical pillar"
+          }
+        }
+      }
+    },
+    "Philosophischer Impuls": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Philosophical impulse"
+          }
+        }
+      }
+    },
+    "Position danach": {},
+    "Positiver Einfluss auf andere Bereiche": {},
+    "Praktische Anwendung": {},
+    "Praktische Übungen": {},
+    "Priorisierung": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prioritisation"
+          }
+        }
+      }
+    },
+    "Priorisierung von Zielen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Goal prioritisation"
+          }
+        }
+      }
+    },
+    "Priorisierungs-Score": {},
+    "Priorisierungs-Score verwenden": {},
+    "Priorität": {},
+    "Prioritäten": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Priorities"
+          }
+        }
+      }
+    },
+    "Prioritäten von heute": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Today's priorities"
+          }
+        }
+      }
+    },
+    "Pro": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pro"
+          }
+        }
+      }
+    },
+    "Profil": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Profile"
+          }
+        }
+      }
+    },
+    "Programm heute starten": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Start programme today"
+          }
+        }
+      }
+    },
+    "Programm neu starten?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restart programme?"
+          }
+        }
+      }
+    },
+    "PÓTHOS": {},
+    "PÓTHOS Activity Index": {},
+    "PÓTHOS entsperren": {},
+    "PÓTHOS erinnert dich lokal an deine Rituale und Reviews – ohne Server, ohne Tracking.": {},
+    "PÓTHOS erinnert dich morgens an deine Tagesmission und abends an deine Reflexion – lokal auf dem Gerät, ohne Server. Du kannst jede Erinnerung einzeln anpassen oder abschalten.": {},
+    "PÓTHOS – The Art of Becoming\nDream with ambition. Think with reason. Act with determination. Master yourself.": {},
+    "Quartalsziel": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quarterly goal"
+          }
+        }
+      }
+    },
+    "Quelle / Urheber (optional)": {},
+    "Radar-Diagramm öffnen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open radar chart"
+          }
+        }
+      }
+    },
+    "Reaktivieren": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reactivate"
+          }
+        }
+      }
+    },
+    "Real (Kaufkraft heute)": {},
+    "Real (heutige Kaufkraft)": {},
+    "Realisierbarkeit": {},
+    "Reflexion": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reflection"
+          }
+        }
+      }
+    },
+    "Reflexion gespeichert": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reflection saved"
+          }
+        }
+      }
+    },
+    "Reflexion nach dem Lesen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reflection after reading"
+          }
+        }
+      }
+    },
+    "Reflexion sichern": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save reflection"
+          }
+        }
+      }
+    },
+    "Reflexion: Was habe ich erlebt und gelernt?": {},
+    "Regelbasierte Hinweise aus deinen Daten": {},
+    "Regelmäßigkeit der Reflexion (Check-ins)": {},
+    "Regeneration": {},
+    "Regeneration ist Teil von Disziplin. PÓTHOS stellt keine medizinischen Diagnosen.": {},
+    "Relevante Literatur": {},
+    "Reversibilität": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reversibility"
+          }
+        }
+      }
+    },
+    "Review": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Review"
+          }
+        }
+      }
+    },
+    "Review abschließen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Complete review"
+          }
+        }
+      }
+    },
+    "Review fällig": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Review due"
+          }
+        }
+      }
+    },
+    "Review – Qualität der Entscheidung getrennt vom Ergebnis": {},
+    "Review-Datum": {},
+    "Reviews": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reviews"
+          }
+        }
+      }
+    },
+    "Rhythmus": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rhythm"
+          }
+        }
+      }
+    },
+    "Richtung": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Direction"
+          }
+        }
+      }
+    },
+    "Risiken": {},
+    "Risiken & Hindernisse": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Risks & obstacles"
+          }
+        }
+      }
+    },
+    "Risiko (hoch = gering)": {},
+    "Rituale, Reviews, Fristen": {},
+    "Rückgängig": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Undo"
+          }
+        }
+      }
+    },
+    "Rückwärtsplanung": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Backward planning"
+          }
+        }
+      }
+    },
+    "Rückwärtsplanung · Hierarchie · Gantt": {},
+    "Schema": {},
+    "Schlaf (Stunden)": {},
+    "Schlafdauer": {},
+    "Schließen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close"
+          }
+        }
+      }
+    },
+    "Schätze deine Eigenschaften ehrlich ein. Es geht um Richtung, nicht um Perfektion.": {},
+    "Score": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Score"
+          }
+        }
+      }
+    },
+    "Scores, Trends, Verteilungen": {},
+    "Seit": {},
+    "Seite / Minute": {},
+    "Seiten": {},
+    "Seitenanzahl": {},
+    "Selbsteinschätzung": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Self-assessment"
+          }
+        }
+      }
+    },
+    "Serien sind ein Hinweis auf Beständigkeit, kein Selbstzweck. Pausen, Urlaub und Regeneration zählen nie negativ.": {},
+    "Sichern": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save"
+          }
+        }
+      }
+    },
+    "Sichtschutz im App-Switcher": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Privacy screen in app switcher"
+          }
+        }
+      }
+    },
+    "Sofort": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Immediately"
+          }
+        }
+      }
+    },
+    "Sonntag": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sunday"
+          }
+        }
+      }
+    },
+    "Sonstige Vermögenswerte": {},
+    "Sprache": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Language"
+          }
+        }
+      }
+    },
+    "Sprache der Inhalte": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Content language"
+          }
+        }
+      }
+    },
+    "Sprache der Oberfläche (iOS-Einstellungen)": {},
+    "Später": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Later"
+          }
+        }
+      }
+    },
+    "Später fortsetzen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continue later"
+          }
+        }
+      }
+    },
+    "Standard-Check-in": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Default check-in"
+          }
+        }
+      }
+    },
+    "Standard-Leitmotiv einsetzen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Use default motto"
+          }
+        }
+      }
+    },
+    "Startdatum": {},
+    "Startentwurf einfügen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Insert starter draft"
+          }
+        }
+      }
+    },
+    "Startentwurf übernehmen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adopt starter draft"
+          }
+        }
+      }
+    },
+    "Startgewohnheiten": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Starter habits"
+          }
+        }
+      }
+    },
+    "Startgewohnheiten ergänzen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add starter habits"
+          }
+        }
+      }
+    },
+    "Startkapital": {},
+    "Startkonfiguration": {},
+    "Statistik": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Statistics"
+          }
+        }
+      }
+    },
+    "Status": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Status"
+          }
+        }
+      }
+    },
+    "Steigerung der Sparrate p. a.": {},
+    "Stichtag": {},
+    "Strategie": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Strategy"
+          }
+        }
+      }
+    },
+    "Strategisch und rational entscheiden": {},
+    "Strategische Relevanz": {},
+    "Strategische Roadmap": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Strategic roadmap"
+          }
+        }
+      }
+    },
+    "Strategische Ziele": {},
+    "Strategische Ziele für das kommende Jahr": {},
+    "Stufen 1–5 (1 = Grundlagen, 5 = Expertise). 0 = noch nicht bewertet.": {},
+    "Subjektive Disziplin & Selbstbeherrschung": {},
+    "Subjektive Selbsteinschätzung": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Subjective self-assessment"
+          }
+        }
+      }
+    },
+    "Subjektive Selbsteinschätzung (1–10). Sie ist getrennt von dokumentierten Aktivitäten und kein Nachweis eines „starken Charakters“.": {},
+    "Subjektive Selbsteinschätzung – keine wissenschaftliche Persönlichkeitsmessung.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Subjective self-assessment – not a scientific personality measurement."
+          }
+        }
+      }
+    },
+    "Subjektive Selbsteinschätzungen und dokumentierte Aktivitäten – keine wissenschaftliche Messung.": {},
+    "Symbol": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Symbol"
+          }
+        }
+      }
+    },
+    "Szenariorechner": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scenario calculator"
+          }
+        }
+      }
+    },
+    "Säule": {},
+    "Säulen-Scores": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pillar scores"
+          }
+        }
+      }
+    },
+    "Tabellen (CSV)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tables (CSV)"
+          }
+        }
+      }
+    },
+    "Tag bewerten (1–10)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rate the day (1–10)"
+          }
+        }
+      }
+    },
+    "Tag hinzufügen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add tag"
+          }
+        }
+      }
+    },
+    "Tage": {},
+    "Tagesmission": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Daily mission"
+          }
+        }
+      }
+    },
+    "Tagesnotiz": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Day note"
+          }
+        }
+      }
+    },
+    "Tagesplan": {},
+    "Tagesziele erreicht": {},
+    "Tags": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tags"
+          }
+        }
+      }
+    },
+    "Tatsächlich": {},
+    "Tatsächliches Ergebnis": {},
+    "Teilen / Exportieren": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Share / export"
+          }
+        }
+      }
+    },
+    "Testbenachrichtigung senden (in 5 Sek.)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Send test notification (in 5 s)"
+          }
+        }
+      }
+    },
+    "Testbenachrichtigung: Deine Erinnerungen funktionieren.": {},
+    "Text": {},
+    "Texte (Markdown)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Texts (Markdown)"
+          }
+        }
+      }
+    },
+    "The Art of Becoming": {},
+    "Timer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Timer"
+          }
+        }
+      }
+    },
+    "Titel": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Title"
+          }
+        }
+      }
+    },
+    "Titel (optional)": {},
+    "Titel, Autor oder ISBN": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Title, author or ISBN"
+          }
+        }
+      }
+    },
+    "Titel, Autor, Kategorie": {},
+    "Training": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Workout"
+          }
+        }
+      }
+    },
+    "Training erfassen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Log workout"
+          }
+        }
+      }
+    },
+    "Training, Schlaf, Regeneration": {},
+    "Trainings": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Workouts"
+          }
+        }
+      }
+    },
+    "Trainingshäufigkeit (12 Wochen)": {},
+    "Transparenter Vorschlag – die App ändert deine Ziele niemals selbstständig.": {},
+    "Täglich im Dashboard anzeigen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show daily on dashboard"
+          }
+        }
+      }
+    },
+    "Tägliche Disziplin": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Daily discipline"
+          }
+        }
+      }
+    },
+    "Tägliche Erinnerung": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Daily reminder"
+          }
+        }
+      }
+    },
+    "Uhrzeit": {},
+    "Uhrzeiten": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Times"
+          }
+        }
+      }
+    },
+    "Unbekannte Typen": {},
+    "Ungültige ISBN (10 oder 13 Stellen).": {},
+    "Unterziel anlegen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Create sub-goal"
+          }
+        }
+      }
+    },
+    "Unterziele": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sub-goals"
+          }
+        }
+      }
+    },
+    "Urlaub, Krankheit, geplante Ruhetage": {},
+    "Ursprüngliche Erwartung": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Original expectation"
+          }
+        }
+      }
+    },
+    "Verbindlichkeiten": {},
+    "Verknüpfe jedes Ziel mit dem langfristigen Ziel, dem es dient – so bleibt jede tägliche Handlung auf deine Vision zurückführbar.": {},
+    "Verknüpft": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Linked"
+          }
+        }
+      }
+    },
+    "Verknüpfungen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Links"
+          }
+        }
+      }
+    },
+    "Verlauf": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "History"
+          }
+        }
+      }
+    },
+    "Vermögensentwicklung": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Net worth development"
+          }
+        }
+      }
+    },
+    "Vermögensstand": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Net worth record"
+          }
+        }
+      }
+    },
+    "Vermögensstand erfassen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Record net worth"
+          }
+        }
+      }
+    },
+    "Vermögensstände": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Net worth records"
+          }
+        }
+      }
+    },
+    "Version": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Version"
+          }
+        }
+      }
+    },
+    "Versprechen gehalten": {},
+    "Vision": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vision"
+          }
+        }
+      }
+    },
+    "Vision in wenigen Sätzen": {},
+    "Vollständiges Backup exportieren (JSON)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export full backup (JSON)"
+          }
+        }
+      }
+    },
+    "Volltextsuche": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Full-text search"
+          }
+        }
+      }
+    },
+    "Von": {},
+    "Von der Lebensvision bis zum Tag": {},
+    "Vor dem Löschen wird ein lokales Backup erstellt.": {},
+    "Vor dem Zieldatum eines Ziels und am Fälligkeitstag von Meilensteinen.": {},
+    "Vorgeschlagene Reihenfolge": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suggested order"
+          }
+        }
+      }
+    },
+    "Vorlagen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Templates"
+          }
+        }
+      }
+    },
+    "Vorname und Name": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "First and last name"
+          }
+        }
+      }
+    },
+    "Vorschlag": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suggestion"
+          }
+        }
+      }
+    },
+    "Vorschlag als Portfolio-Reihenfolge übernehmen": {},
+    "Vorschläge": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suggestions"
+          }
+        }
+      }
+    },
+    "Vorschläge sind frei ablehnbar. Bevorzugt werden Kategorien mit der größten Lücke zwischen Selbsteinschätzung und Zielwert.": {},
+    "Warum ist diese Eigenschaft für mich wichtig?": {},
+    "Warum ist sie mir wichtig?": {},
+    "Was bedeutet dieser Wert für mich?": {},
+    "Was bedeutet dieser Wert für mich? (tippen)": {},
+    "Was beschäftigt dich?": {},
+    "Was ist die nächste Handlung?": {},
+    "Was ist heute wirklich wichtig?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What really matters today?"
+          }
+        }
+      }
+    },
+    "Was ist noch erforderlich?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What is still required?"
+          }
+        }
+      }
+    },
+    "Was ist passiert?": {},
+    "Was lerne ich daraus?": {},
+    "Weiterbildung": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Training"
+          }
+        }
+      }
+    },
+    "Weitere Kriterien": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "More criteria"
+          }
+        }
+      }
+    },
+    "Weitere Priorität": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Additional priority"
+          }
+        }
+      }
+    },
+    "Welche Haltung oder Handlung soll diesen Tag prägen?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Which attitude or action should shape this day?"
+          }
+        }
+      }
+    },
+    "Welche messbare Wirkung hatte es?": {},
+    "Wenn Erkenntnisse zur Wiederholung fällig sind.": {},
+    "Wer bin ich heute?": {},
+    "Wer bin ich – wer will ich werden?": {},
+    "Wert": {},
+    "Wert erfassen …": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Record value …"
+          }
+        }
+      }
+    },
+    "Werte": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Values"
+          }
+        }
+      }
+    },
+    "Wichtigste Erkenntnis der Session": {},
+    "Wie ausgeprägt ist jede Eigenschaft heute – gemessen an deiner eigenen Definition?": {},
+    "Wie fühle ich mich heute?": {},
+    "Wie geht es dir?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How are you?"
+          }
+        }
+      }
+    },
+    "Wie ordne ich die Inhalte ein?": {},
+    "Wiederherstellen …": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restore …"
+          }
+        }
+      }
+    },
+    "Wiederholung": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Repeat"
+          }
+        }
+      }
+    },
+    "Wiederholung fällig": {},
+    "Wiederholung geplant": {},
+    "Wirkung": {},
+    "Wissen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Knowledge"
+          }
+        }
+      }
+    },
+    "Wissen → Handlung": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Knowledge → action"
+          }
+        }
+      }
+    },
+    "Wissen → Reflexion → Handlung → Erfahrung → Charakterentwicklung": {},
+    "Wissensdatenbank": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Knowledge base"
+          }
+        }
+      }
+    },
+    "Wo.": {},
+    "Woche beginnt am": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Week starts on"
+          }
+        }
+      }
+    },
+    "Woche · Monat · Quartal · Jahr": {},
+    "Wochen": {},
+    "Wochenpriorität": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Weekly priority"
+          }
+        }
+      }
+    },
+    "Wochenreflexion": {},
+    "Wochentag": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Weekday"
+          }
+        }
+      }
+    },
+    "Wähle die Denkmodelle, die zur Entscheidung passen – keines ist Pflicht.": {},
+    "Wähle fünf bis zehn Werte und beschreibe, was jeder für dich bedeutet. Ziehe zum Priorisieren (Bearbeiten).": {},
+    "Zeithorizont": {},
+    "Zeithorizonte": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Time horizons"
+          }
+        }
+      }
+    },
+    "Zeithorizonte strukturieren Visionen und Ziele. Eigene Horizonte (z. B. 2 Jahre) kannst du ergänzen.": {},
+    "Zeithorizonte von heute bis zur Lebensvision": {},
+    "Zeitleiste": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Timeline"
+          }
+        }
+      }
+    },
+    "Zeitraum": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Period"
+          }
+        }
+      }
+    },
+    "Zertifizierung / Weiterbildung hinzufügen": {},
+    "Ziel": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Goal"
+          }
+        }
+      }
+    },
+    "Ziel als überprüft markieren": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mark goal as reviewed"
+          }
+        }
+      }
+    },
+    "Ziel aus der Handlung erstellen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Create goal from action"
+          }
+        }
+      }
+    },
+    "Ziel daraus erstellen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Create goal"
+          }
+        }
+      }
+    },
+    "Ziel für diesen Horizont anlegen": {},
+    "Ziel löschen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete goal"
+          }
+        }
+      }
+    },
+    "Ziel löschen?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete goal?"
+          }
+        }
+      }
+    },
+    "Ziel nicht gefunden": {},
+    "Ziel-Portfolio": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Goal portfolio"
+          }
+        }
+      }
+    },
+    "Zielbetrag": {},
+    "Zieldatum": {},
+    "Zieldatum überschritten. Passe Datum, Umfang oder Status bewusst an.": {},
+    "Ziele": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Goals"
+          }
+        }
+      }
+    },
+    "Ziele dieses Horizonts": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Goals of this horizon"
+          }
+        }
+      }
+    },
+    "Ziele für das nächste Quartal": {},
+    "Ziele, Vermögen, Szenarien": {},
+    "Zieltyp": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Goal type"
+          }
+        }
+      }
+    },
+    "Zielwert": {},
+    "Zielwert pro Tag": {},
+    "Zielzustand": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Target state"
+          }
+        }
+      }
+    },
+    "Zirkuläre Verknüpfung": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Circular link"
+          }
+        }
+      }
+    },
+    "Zitate bitte mit Seitenangabe aus deiner Ausgabe erfassen.": {},
+    "Zukunft": {},
+    "Zukunftshorizont": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Future horizon"
+          }
+        }
+      }
+    },
+    "Zuletzt betrachtet": {},
+    "Zurück": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Back"
+          }
+        }
+      }
+    },
+    "Zusammenfassung & Umsetzung": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Summary & implementation"
+          }
+        }
+      }
+    },
+    "Zusammenführen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Merge"
+          }
+        }
+      }
+    },
+    "angenommen": {},
+    "ausgelassen": {},
+    "bewusst ausgelassen": {},
+    "dient: ": {},
+    "diese Woche": {},
+    "diesen Monat": {},
+    "erfüllt": {},
+    "erledigt": {},
+    "iOS-Einstellungen öffnen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open iOS settings"
+          }
+        }
+      }
+    },
+    "nicht erfüllt": {},
+    "nicht fällig / Pause": {},
+    "oder: Aktuelle Seite": {},
+    "offen": {},
+    "pausiert": {},
+    "pro Monat": {},
+    "pro Woche": {},
+    "z. B. Bestätigungsfehler, Überoptimismus, Sunk Cost": {},
+    "z. B. neue Lebensphase, Erkenntnis aus einem Buch …": {},
+    "Änderungen an Ziel oder Rhythmus gelten ab heute. Vergangene Tage werden weiter mit der damals gültigen Vorgabe bewertet.": {},
+    "Öffnen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open"
+          }
+        }
+      }
+    },
+    "Ø Entscheidungsqualität": {},
+    "Ø Ergebnisqualität": {},
+    "Ø Seiten/Buch": {},
+    "Ø Wert (30 Tage)": {},
+    "Ø pro Tag": {},
+    "Über dich": {},
+    "Übereinstimmung mit Werten": {},
+    "Überfällig": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Overdue"
+          }
+        }
+      }
+    },
+    "Übergeordnetes Ziel": {},
+    "Übernehmen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apply"
+          }
+        }
+      }
+    },
+    "Überspringen – später einrichten": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skip – set up later"
+          }
+        }
+      }
+    },
+    "Übertragen wird nur dein Suchbegriff bzw. die ISBN – keine Lesegewohnheiten oder Notizen.": {},
+    "Übungen": {},
+    "πόθος – die Sehnsucht nach dem noch Unerreichten. Dein Charakter wird nicht nur durch Gedanken geformt, sondern durch Entscheidungen, Gewohnheiten und Handlungen.": {}
+  },
+  "version": "1.0"
+}

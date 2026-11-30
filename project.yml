@@ -1,0 +1,90 @@
+# XcodeGen specification – reproducible alternative to Pothos.xcodeproj.
+#
+#   brew install xcodegen
+#   xcodegen generate                       # app + tests
+#   xcodegen generate --spec project.widgets.yml   # app + tests + widgets (needs App Groups)
+#
+# Signing values come from Config/Signing.xcconfig.
+name: Pothos
+options:
+  bundleIdPrefix: de.example
+  deploymentTarget:
+    iOS: "18.0"
+  developmentLanguage: de
+  createIntermediateGroups: true
+configFiles:
+  Debug: Config/Signing.xcconfig
+  Release: Config/Signing.xcconfig
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    IPHONEOS_DEPLOYMENT_TARGET: "18.0"
+    LOCALIZATION_PREFERS_STRING_CATALOGS: YES
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+packages:
+  PothosKit:
+    path: PothosKit
+targets:
+  Pothos:
+    type: application
+    platform: iOS
+    sources:
+      - path: Pothos
+    dependencies:
+      - package: PothosKit
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(POTHOS_BUNDLE_ID)
+        MARKETING_VERSION: 1.0.0
+        CURRENT_PROJECT_VERSION: 1
+        TARGETED_DEVICE_FAMILY: 1
+        GENERATE_INFOPLIST_FILE: YES
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        SWIFT_EMIT_LOC_STRINGS: YES
+        SUPPORTS_MACCATALYST: NO
+        INFOPLIST_KEY_CFBundleDisplayName: PÓTHOS
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.lifestyle
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: UIInterfaceOrientationPortrait
+        INFOPLIST_KEY_NSCameraUsageDescription: PÓTHOS nutzt die Kamera ausschließlich, um ISBN-Barcodes von Büchern zu scannen.
+        INFOPLIST_KEY_NSFaceIDUsageDescription: PÓTHOS nutzt Face ID, um deine persönlichen Daten und Finanzen vor fremden Blicken zu schützen.
+        INFOPLIST_KEY_NSHealthShareUsageDescription: PÓTHOS liest nach deiner Zustimmung Trainings, Körpergewicht und Schlafdauer, um deine körperliche Entwicklung darzustellen. Es werden keine Daten geschrieben oder weitergegeben.
+  PothosTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [PothosTests]
+    dependencies:
+      - target: Pothos
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(POTHOS_BUNDLE_ID).tests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_HOST: $(BUILT_PRODUCTS_DIR)/Pothos.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Pothos
+        BUNDLE_LOADER: $(TEST_HOST)
+  PothosUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [PothosUITests]
+    dependencies:
+      - target: Pothos
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(POTHOS_BUNDLE_ID).uitests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: Pothos
+schemes:
+  Pothos:
+    build:
+      targets:
+        Pothos: all
+    test:
+      targets:
+        - PothosTests
+        - PothosUITests
+        - package: PothosKit/PothosKitTests
+    run:
+      config: Debug
+    archive:
+      config: Release
