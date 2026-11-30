@@ -1,0 +1,14 @@
+# Xcode
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.xcscmblueprint
+.swiftpm/
+.build/
+PothosKit/.build/
+PothosKit/.swiftpm/
+# macOS
+.DS_Store
+# Local signing overrides
+Config/Signing.local.xcconfig
