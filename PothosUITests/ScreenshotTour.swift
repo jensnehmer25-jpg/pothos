@@ -10,6 +10,9 @@ final class ScreenshotTour: XCTestCase {
         continueAfterFailure = true
     }
 
+    /// The CI simulator runs in English – screenshots should show the German UI.
+    private let german = ["-AppleLanguages", "(de)", "-AppleLocale", "de_DE"]
+
     private func snap(_ app: XCUIApplication, _ name: String) {
         _ = app.wait(for: .runningForeground, timeout: 2)
         Thread.sleep(forTimeInterval: 0.8)
@@ -37,13 +40,13 @@ final class ScreenshotTour: XCTestCase {
     func testScreenshotTour() {
         // Onboarding welcome
         let onboarding = XCUIApplication()
-        onboarding.launchArguments = ["-uitesting"]
+        onboarding.launchArguments = ["-uitesting"] + german
         onboarding.launch()
         snap(onboarding, "00 Onboarding")
         onboarding.terminate()
 
         let app = XCUIApplication()
-        app.launchArguments = ["-uitesting", "-skipOnboarding", "-sampleData"]
+        app.launchArguments = ["-uitesting", "-skipOnboarding", "-sampleData"] + german
         app.launch()
         let tabs = app.tabBars.buttons
         XCTAssertTrue(tabs.element(boundBy: 0).waitForExistence(timeout: 8))
@@ -64,8 +67,9 @@ final class ScreenshotTour: XCTestCase {
             tapButton(app, beginningWith: "Morgen-Check-in")
         }
         snap(app, "04 Morgen-Check-in")
-        let cancel = app.buttons["Abbrechen"].firstMatch
-        if cancel.exists { cancel.tap() }
+        let cancel = app.buttons["cancelMorning"].firstMatch
+        if cancel.waitForExistence(timeout: 3) { cancel.tap() } else { app.swipeDown(velocity: .fast) }
+        XCTAssertTrue(app.tabBars.buttons.element(boundBy: 1).waitForExistence(timeout: 5))
 
         // Strategy
         tabs.element(boundBy: 1).tap()

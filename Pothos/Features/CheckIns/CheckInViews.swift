@@ -60,7 +60,7 @@ struct MorningCheckInView: View {
             .navigationTitle("Morgenritual")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
-                ToolbarItem(placement: .cancellationAction) { Button("Abbrechen") { dismiss() } }
+                ToolbarItem(placement: .cancellationAction) { Button("Abbrechen") { dismiss() }.accessibilityIdentifier("cancelMorning") }
                 ToolbarItem(placement: .confirmationAction) {
                     Button("Abschließen") { save() }
                         .fontWeight(.semibold)

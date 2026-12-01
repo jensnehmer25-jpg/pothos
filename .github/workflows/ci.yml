@@ -23,6 +23,8 @@ jobs:
   ios:
     runs-on: macos-15
     timeout-minutes: 60
+    permissions:
+      contents: write   # publish screenshots branch and the "latest-build" release
     steps:
       - uses: actions/checkout@v5
       - name: Show Xcode version
@@ -61,6 +63,18 @@ jobs:
           name: Pothos-screenshots
           path: screenshots
           retention-days: 14
+      - name: Publish screenshots to branch "screenshots"
+        if: ${{ !cancelled() && github.ref == 'refs/heads/main' && hashFiles('screenshots/manifest.json') != '' }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p publish
+          python3 .github/scripts/screenshot_gallery.py screenshots publish "${GITHUB_SHA::7}"
+          cd publish
+          git init -q -b screenshots
+          git add .
+          git -c user.name="PÓTHOS CI" -c user.email="ci@localhost" commit -qm "Screenshots ${GITHUB_SHA::7}"
+          git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" screenshots
       - name: Build unsigned device app (.ipa)
         if: ${{ !cancelled() }}
         run: |
@@ -81,3 +95,12 @@ jobs:
           name: Pothos-unsigned-ipa
           path: Pothos-unsigned.ipa
           retention-days: 14
+      - name: Publish .ipa as release "latest-build"
+        if: ${{ !cancelled() && github.ref == 'refs/heads/main' && hashFiles('Pothos-unsigned.ipa') != '' }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          NOTES="Unsignierte App-Datei für Sideloadly (siehe WINDOWS.md). Stand: ${GITHUB_SHA::7}, Build ${{ github.run_number }}."
+          gh release view latest-build >/dev/null 2>&1 || gh release create latest-build --title "Neuester Build" --notes "$NOTES" --prerelease --target "$GITHUB_SHA"
+          gh release edit latest-build --notes "$NOTES"
+          gh release upload latest-build Pothos-unsigned.ipa --clobber
