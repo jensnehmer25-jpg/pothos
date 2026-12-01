@@ -23,7 +23,7 @@ struct RadarChart: View {
             GeometryReader { geo in
                 let size = min(geo.size.width, geo.size.height)
                 let center = CGPoint(x: geo.size.width / 2, y: geo.size.height / 2)
-                let radius = size / 2 - 34
+                let radius = max(40, size / 2 - 60)
                 ZStack {
                     Canvas { ctx, _ in
                         guard axes.count >= 3 else { return }
@@ -52,12 +52,14 @@ struct RadarChart: View {
                         }
                     }
                     ForEach(Array(axes.enumerated()), id: \.offset) { i, name in
-                        let pt = point(center: center, radius: radius + 20, index: i, count: axes.count)
+                        let pt = point(center: center, radius: radius + 26, index: i, count: axes.count)
                         Text(name)
                             .font(.system(size: 9, weight: .medium))
                             .foregroundStyle(Theme.textSecondary)
                             .multilineTextAlignment(.center)
-                            .frame(width: 70)
+                            .lineLimit(2)
+                            .minimumScaleFactor(0.75)
+                            .frame(width: 64)
                             .position(pt)
                     }
                 }

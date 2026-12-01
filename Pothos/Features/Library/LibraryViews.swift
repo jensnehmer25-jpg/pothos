@@ -41,7 +41,7 @@ struct BookCover: View {
             } else {
                 ZStack {
                     LinearGradient(colors: [(book.pillars.first?.color ?? Theme.accent).opacity(0.55), Theme.surfaceRaised], startPoint: .topLeading, endPoint: .bottomTrailing)
-                    Text(String(book.title.prefix(1)))
+                    Text(String(book.title.first(where: { $0.isLetter || $0.isNumber }) ?? "·"))
                         .font(.system(size: width * 0.45, design: .serif).weight(.semibold))
                         .foregroundStyle(Theme.textPrimary.opacity(0.8))
                 }

@@ -412,8 +412,16 @@ final class AnalyticsAndMentorTests: XCTestCase {
         try onMain {
             let (store, _) = try makeStore()
             Seeder.seedBaseConfiguration(store)
-            // Monday 30 Nov: previous week not reviewed → suggest previous week.
+            // First use today: periods before first use are never suggested or due.
+            XCTAssertEqual(ReviewEngine.suggestedPeriod(.weekly, store: store).start, TestEnv.day("2026-11-30"))
+            XCTAssertFalse(ReviewEngine.isDue(.weekly, store: store))
+            XCTAssertFalse(ReviewEngine.isDue(.quarterly, store: store))
+            XCTAssertFalse(ReviewEngine.isDue(.annual, store: store))
+            // With data from the previous week: suggest and flag the previous week.
+            var m = MorningCheckIn(); m.day = TestEnv.day("2026-11-20")
+            store.save(m)
             XCTAssertEqual(ReviewEngine.suggestedPeriod(.weekly, store: store).start, TestEnv.day("2026-11-23"))
+            XCTAssertTrue(ReviewEngine.isDue(.weekly, store: store))
             // 30 Nov is the last day of the month → current month.
             XCTAssertEqual(ReviewEngine.suggestedPeriod(.monthly, store: store).start, TestEnv.day("2026-11-01"))
             var e = JournalEntry(); e.day = TestEnv.day("2025-11-30"); e.title = "Damals"

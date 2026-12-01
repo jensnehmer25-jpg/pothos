@@ -38,7 +38,15 @@ public enum ReviewEngine {
         }
         if nearEnd { return current }
         let prevDone = store.review(kind: kind, periodStart: previous.start)?.completedAt != nil
-        return prevDone ? current : previous
+        // Never ask to review a period that ended before PÓTHOS was used.
+        if prevDone || previous.end < firstUseDay(store) { return current }
+        return previous
+    }
+
+    /// First day of use: profile creation or the earliest recorded data.
+    public static func firstUseDay(_ store: PothosStore) -> LocalDay {
+        let created = LocalDay(store.profile.createdAt, calendar: store.calendar)
+        return min(created, AnalyticsEngine.earliestDay(store) ?? created)
     }
 
     public static func isDue(_ kind: ReviewKind, store: PothosStore) -> Bool {

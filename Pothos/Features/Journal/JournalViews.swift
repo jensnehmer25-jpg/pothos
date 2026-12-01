@@ -13,7 +13,7 @@ struct ChronicleView: View {
             List {
                 Section {
                     NavigationLink { JournalView() } label: {
-                        HubRow(title: String(localized: "Journal"), subtitle: String(localized: "\(store.journal.items.count) Einträge · Zeitleiste & Kalender"), symbol: "book.pages")
+                        HubRow(title: String(localized: "Journal"), subtitle: (store.journal.items.count == 1 ? String(localized: "1 Eintrag") : String(localized: "\(store.journal.items.count) Einträge")) + " · " + String(localized: "Zeitleiste & Kalender"), symbol: "book.pages")
                     }
                     .accessibilityIdentifier("journalLink")
                     NavigationLink { OnThisDayView() } label: {

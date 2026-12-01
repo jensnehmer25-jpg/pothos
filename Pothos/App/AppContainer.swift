@@ -90,6 +90,7 @@ final class AppContainer {
         if uiTesting && args.contains("-sampleData") {
             // Screenshot tour: starter templates + clearly marked sample data.
             Seeder.seedHabits(store)
+            store.save(store.habits.items.map { h in var x = h; x.startDay = store.today.adding(days: -30); return x })
             Seeder.seedBooks(store)
             Seeder.adoptManifestoDraft(store)
             Seeder.importSampleData(store)

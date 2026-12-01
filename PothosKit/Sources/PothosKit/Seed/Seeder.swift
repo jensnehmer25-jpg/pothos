@@ -17,6 +17,8 @@ public enum Seeder {
         }
         if store.profiles.items.isEmpty {
             var p = UserProfile()
+            p.createdAt = store.now()
+            p.updatedAt = store.now()
             p.currentPosition = L("IT Portfolio Manager", "IT Portfolio Manager")(lang)
             p.organization = L("Großes internationales Energieunternehmen", "Large international energy company")(lang)
             p.careerAspiration = L("Strategische Führungsposition", "Strategic leadership position")(lang)

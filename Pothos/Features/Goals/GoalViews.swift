@@ -26,7 +26,6 @@ struct GoalPortfolioView: View {
                     Text("Überfällig").tag(GoalEngine.Filter.overdue)
                     Text("Gefährdet").tag(GoalEngine.Filter.atRisk)
                     Text("Ohne Schritt").tag(GoalEngine.Filter.noNextAction)
-                    Text("Archiv").tag(GoalEngine.Filter.archive)
                 }
                 .pickerStyle(.segmented)
                 .listRowBackground(Color.clear)
@@ -52,6 +51,11 @@ struct GoalPortfolioView: View {
                 }
             } header: {
                 Text("\(goals.count) Ziele · Reihenfolge = Priorität (ziehen zum Ändern)")
+            }
+            Section {
+                NavigationLink { GoalArchiveView() } label: {
+                    Label("Archiv – abgeschlossen & verworfen (\(all.filter { $0.status.isClosed }.count))", systemImage: "archivebox")
+                }
             }
         }
         .pothosBackground()
@@ -101,6 +105,26 @@ struct GoalPortfolioView: View {
         if let st = statusFilter, g.status != st { return false }
         if !query.isEmpty && !TextSearch.matches(query, [g.title, g.details, g.nextAction]) { return false }
         return true
+    }
+}
+
+/// Completed and discarded goals.
+struct GoalArchiveView: View {
+    @Environment(PothosStore.self) private var store
+
+    var body: some View {
+        let closed = store.goals.items.filter { $0.status.isClosed }
+            .sorted { ($0.completedAt ?? $0.updatedAt) > ($1.completedAt ?? $1.updatedAt) }
+        List {
+            if closed.isEmpty {
+                EmptyHint(title: String(localized: "Archiv ist leer"), message: String(localized: "Abgeschlossene und verworfene Ziele erscheinen hier."), symbol: "archivebox")
+            }
+            ForEach(closed) { goal in
+                NavigationLink { GoalDetailView(goalID: goal.id) } label: { GoalRow(goal: goal) }
+            }
+        }
+        .pothosBackground()
+        .navigationTitle("Archiv")
     }
 }
 
@@ -603,7 +627,7 @@ struct RoadmapView: View {
             }
         }
         .background(Theme.background.ignoresSafeArea())
-        .navigationTitle("Strategische Roadmap")
+        .navigationTitle("Roadmap")
     }
 }
 
