@@ -76,7 +76,8 @@ public struct LocalDay: Hashable, Comparable, Codable, Sendable, CustomStringCon
         "\(LocalDay.pad(year, 4))-\(LocalDay.pad(month, 2))-\(LocalDay.pad(day, 2))"
     }
 
-    static func pad(_ value: Int, _ width: Int) -> String {
+    /// Zero-padded number, e.g. pad(7, 2) == "07".
+    public static func pad(_ value: Int, _ width: Int) -> String {
         let s = String(abs(value))
         let padded = s.count >= width ? s : String(repeating: "0", count: width - s.count) + s
         return value < 0 ? "-" + padded : padded
