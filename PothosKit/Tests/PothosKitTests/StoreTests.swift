@@ -194,13 +194,13 @@ final class StoreTests: XCTestCase {
             let (store, _) = try makeStore()
             var b = Book(); b.title = "Ethik"; b.pageCount = 100; b.status = .next
             store.saveBook(b)
-            var s = ReadingSession(); s.bookID = b.id; s.pagesRead = 30; s.minutes = 25
+            var s = ReadingSession(); s.bookID = b.id; s.day = store.today; s.pagesRead = 30; s.minutes = 25
             var result = store.addReadingSession(s)
             XCTAssertEqual(result.book?.currentPage, 30)
             XCTAssertEqual(result.book?.status, .reading)
             XCTAssertEqual(result.book?.startDay, store.today)
             XCTAssertFalse(result.reachedEnd)
-            var s2 = ReadingSession(); s2.bookID = b.id; s2.endPosition = 120; s2.minutes = 60
+            var s2 = ReadingSession(); s2.bookID = b.id; s2.day = store.today; s2.endPosition = 120; s2.minutes = 60
             result = store.addReadingSession(s2)
             XCTAssertEqual(result.book?.currentPage, 100)
             XCTAssertTrue(result.reachedEnd)
@@ -211,7 +211,7 @@ final class StoreTests: XCTestCase {
 
             var audio = Book(); audio.format = .audiobook; audio.audioMinutesTotal = 600
             store.saveBook(audio)
-            var s3 = ReadingSession(); s3.bookID = audio.id; s3.minutes = 45
+            var s3 = ReadingSession(); s3.bookID = audio.id; s3.day = store.today; s3.minutes = 45
             store.addReadingSession(s3)
             XCTAssertEqual(store.books.item(audio.id)?.audioMinutesCurrent, 45)
             XCTAssertEqual(ReadingEngine.progress(store.books.item(audio.id)!), 0.075, accuracy: 0.0001)

@@ -31,6 +31,7 @@ jobs:
         working-directory: PothosKit
         run: swift test
       - name: Build app for simulator
+        if: ${{ !cancelled() }}
         run: |
           xcodebuild build-for-testing \
             -project Pothos.xcodeproj -scheme Pothos \
@@ -38,6 +39,7 @@ jobs:
             -derivedDataPath build \
             CODE_SIGNING_ALLOWED=NO
       - name: Run app tests on simulator
+        if: ${{ !cancelled() }}
         run: |
           DEVICE=$(xcrun simctl list devices available | grep -m1 -oE 'iPhone [0-9]+( Pro)?' || echo "iPhone 16")
           xcodebuild test-without-building \
@@ -46,6 +48,7 @@ jobs:
             -derivedDataPath build \
             CODE_SIGNING_ALLOWED=NO
       - name: Build unsigned device app (.ipa)
+        if: ${{ !cancelled() }}
         run: |
           xcodebuild build \
             -project Pothos.xcodeproj -scheme Pothos -configuration Release \
@@ -58,6 +61,7 @@ jobs:
           (cd ipa && zip -qry ../Pothos-unsigned.ipa Payload)
           ls -lh Pothos-unsigned.ipa
       - name: Upload unsigned .ipa
+        if: ${{ !cancelled() && hashFiles('Pothos-unsigned.ipa') != '' }}
         uses: actions/upload-artifact@v4
         with:
           name: Pothos-unsigned-ipa
