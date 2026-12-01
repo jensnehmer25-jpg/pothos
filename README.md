@@ -49,6 +49,10 @@ tools/                       App-Icon-Generator, String-Catalog-Generator
 
 Die ausführliche Anleitung, auch zu Developer Mode, abgelaufenen Profilen, TestFlight und Gerätewechsel, steht in **[INSTALLATION.md](INSTALLATION.md)**.
 
+**Direkt ansehen und installieren:**
+- Screenshots (automatisch aus dem Simulator): https://github.com/jensnehmer25-jpg/pothos/tree/screenshots
+- Neueste App-Datei (`.ipa`) zum Installieren per Sideloadly: https://github.com/jensnehmer25-jpg/pothos/releases/tag/latest-build
+
 **Kein Mac vorhanden?** Mit einem Windows-Laptop baut ein Cloud-Mac (GitHub Actions) die App. Installiert wird über Sideloadly (kostenlos) oder TestFlight. Siehe **[WINDOWS.md](WINDOWS.md)**.
 
 ## Dokumentation

@@ -39,6 +39,10 @@ So geht's unter Windows:
 
 ## Weg A – Kostenlos: Sideloadly unter Windows (7-Tage-Signatur)
 
+> **Abkürzung:** Die jeweils neueste `Pothos-unsigned.ipa` liegt immer unter
+> https://github.com/jensnehmer25-jpg/pothos/releases/tag/latest-build. Die Screenshots
+> findest du unter https://github.com/jensnehmer25-jpg/pothos/tree/screenshots.
+
 Die unsignierte `.ipa` muss mit einer Apple-ID signiert werden, bevor das iPhone sie akzeptiert. Unter Windows übernehmen das Werkzeuge wie **Sideloadly** oder **AltStore (AltServer für Windows)**. Sie nutzen dieselbe kostenlose Entwickler-Signatur, die auch Xcode mit einem Personal Team verwendet. Das ist **keine Umgehung** von Apples Schutz, die 7-Tage-Grenze bleibt bestehen.
 
 **Wichtig vorab:**
