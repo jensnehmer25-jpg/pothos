@@ -4,7 +4,7 @@ Diese Anleitung beschreibt die private Installation **ohne App Store**, direkt �
 
 > **Kein Mac?** Dann gilt [WINDOWS.md](WINDOWS.md): Ein Cloud-Mac baut die App, installiert wird von Windows aus oder über TestFlight.
 
-> **Wichtig:** Die App wurde in einer Linux-Umgebung ohne Xcode entwickelt. Der plattformunabhängige Kern (PothosKit) ist dort kompiliert und getestet. Der erste Build der iOS-App findet auf deinem Mac statt. Falls Xcode dabei Fehler meldet, siehe Abschnitt „Erster Build: Fehler beheben“.
+> Die App wird bei jedem Hochladen per GitHub Actions (Xcode 16.4) gebaut und getestet. Ein Build in deinem eigenen Xcode sollte daher ohne Anpassungen durchlaufen.
 
 ---
 
@@ -164,7 +164,7 @@ Symptom: Die App startet nicht oder schließt sich sofort. Lösung:
 
 ## Erster Build: Fehler beheben
 
-Da die iOS-Oberfläche ohne Xcode geschrieben wurde, können beim ersten Build vereinzelt Compilerfehler auftreten, typischerweise Kleinigkeiten in SwiftUI-Signaturen.
+Die CI baut mit Xcode 16.4. Neuere Xcode-Versionen können neue Warnungen oder vereinzelt Fehler melden.
 
 1. In Xcode im **Issue Navigator** (⌘5) die Fehler ansehen.
 2. Meist zeigt Xcode einen **Fix-it** an, der sich per Klick übernehmen lässt.

@@ -67,10 +67,19 @@ Die ausführliche Anleitung, auch zu Developer Mode, abgelaufenen Profilen, Test
 | [ROADMAP.md](ROADMAP.md) | Entwicklungsphasen und Status |
 | [CHANGELOG.md](CHANGELOG.md) | Versionshistorie |
 
-## Verifikationsstatus (ehrlich)
+## Verifikationsstatus
 
-- **PothosKit** (Modelle, Persistenz-Orchestrierung, alle Engines, Backup, Migration): 62 Tests **laufen grün**, ausgeführt mit Swift 6.1 unter Linux (`swift test`).
-- **iOS-App** (SwiftUI, SwiftData, UIKit-Dienste): Alle Dateien sind **syntaktisch geprüft** (Swift-Parser), Symbole und Projektdatei sind validiert. Kompiliert wurde die App aber **nicht**, weil in der Entwicklungsumgebung weder macOS noch Xcode verfügbar war. Den ersten Build führst du in Xcode aus. Details und die offene Prüfliste stehen in [TESTING.md](TESTING.md).
+Bei jedem Hochladen auf GitHub baut und testet die CI (`.github/workflows/ci.yml`) das Projekt auf echten Apple-Rechnern (Xcode 16.4, iOS-18-Simulator „iPhone 16 Pro“):
+
+| Prüfung | Ergebnis |
+|---|---|
+| Build der iOS-App (Simulator und Gerät, Debug und Release) | ✅ |
+| PothosKit-Tests (Linux und macOS) | ✅ 62/62 |
+| App-Tests (SwiftData, Benachrichtigungen, Router, PDF, Backup) | ✅ 8/8 |
+| UI-Tests (Onboarding, Tabs, Morgen-Check-in, Gewohnheit, Ziel) | ✅ 5/5 |
+| Unsignierte `.ipa` als Download | ✅ |
+
+Noch nicht geprüft ist das Verhalten auf einem echten iPhone: Zustellung von Benachrichtigungen, Face ID, Kamera und Apple Health. Siehe [TESTING.md](TESTING.md).
 
 ## Lizenz und Nutzung
 

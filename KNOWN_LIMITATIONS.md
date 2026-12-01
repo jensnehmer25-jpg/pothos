@@ -1,7 +1,7 @@
 # Bekannte Einschränkungen
 
 ## Entwicklung & Build
-- **Die iOS-App wurde ohne Xcode entwickelt und nicht kompiliert.** Der Kern (PothosKit) ist kompiliert und getestet, die App-Dateien sind syntaktisch geprüft. Beim ersten Build können einzelne SwiftUI-Typfehler auftreten, die in Xcode meist per Fix-it lösbar sind.
+- Die App wird per GitHub Actions mit Xcode 16.4 gebaut und im Simulator getestet. Auf einem physischen iPhone ist sie noch **nicht** geprüft (siehe TESTING.md).
 - Erforderlich ist **Xcode 16 oder neuer** (die Projektdatei nutzt synchronisierte Ordner, `objectVersion 77`). Für ältere Xcode-Versionen das Projekt per `xcodegen generate` erzeugen.
 - Mindestversion **iOS 18**.
 

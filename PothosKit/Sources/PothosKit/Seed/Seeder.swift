@@ -248,6 +248,49 @@ public enum Seeder {
         insight.createdAt = store.now()
         track(insight)
 
+        // A sample book in progress with a few reading sessions.
+        var book = Book()
+        book.title = L("[Beispiel] Selbstbetrachtungen", "[Sample] Meditations")(lang)
+        book.author = "Marc Aurel"
+        book.pillars = [.aurelius]
+        book.status = .reading
+        book.pageCount = 200
+        book.currentPage = 64
+        book.startDay = today.adding(days: -10)
+        track(book)
+        for (i, pages) in [22, 18, 24].enumerated() {
+            var session = ReadingSession()
+            session.bookID = book.id
+            session.day = today.adding(days: -9 + i * 4)
+            session.pagesRead = pages
+            session.minutes = 25 + i * 5
+            track(session)
+        }
+
+        // Subjective self-assessments (baseline 30 days ago and today) for the radar.
+        for trait in store.traits.items.filter(\.isActive) {
+            let h = StableHash.fnv1a(trait.name)
+            var baseline = TraitAssessment()
+            baseline.traitID = trait.id
+            baseline.day = today.adding(days: -30)
+            baseline.score = Int(3 + h % 4)
+            track(baseline)
+            var current = TraitAssessment()
+            current.traitID = trait.id
+            current.day = today
+            current.score = min(10, baseline.score + Int(h % 3))
+            track(current)
+        }
+
+        for (offset, kind) in [(1, WorkoutKind.strength), (3, .running), (5, .strength)] {
+            var w = Workout()
+            w.day = today.adding(days: -offset)
+            w.kind = kind
+            w.minutes = kind == .running ? 35 : 50
+            w.distanceKm = kind == .running ? 6.2 : nil
+            track(w)
+        }
+
         store.updateSettings { $0.sampleRecordIDs.append(contentsOf: ids) }
         store.flush()
     }

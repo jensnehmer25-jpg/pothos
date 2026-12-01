@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.0.1] – 2026-12-01
+
+- Erster vollständiger Build mit Xcode 16.4 über GitHub Actions: App, 62 Kern-, 8 App- und 5 UI-Tests grün.
+- Behoben: fehlende `public`-Freigabe von `LocalDay.pad`.
+- Behoben: ein vom Systemdatum abhängiger Test.
+- UI-Test öffnet den Morgen-Check-in robuster über das Dashboard.
+- CI erzeugt eine unsignierte `.ipa` (für Sideloadly) und Screenshots der Hauptbildschirme.
+- Beispieldaten ergänzt: Beispielbuch mit Lesesessions, Selbsteinschätzungen und Trainings, weiterhin separat entfernbar.
+- Export-Compliance-Schlüssel gesetzt (nur HTTPS, `ITSAppUsesNonExemptEncryption = NO`).
+- Neue Anleitung WINDOWS.md für die Nutzung ohne Mac.
+
 ## [1.0.0] – 2026-11-30
 
 Erste vollständige Version (Phasen 1–3, Phase 4 teilweise).

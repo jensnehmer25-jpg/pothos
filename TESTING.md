@@ -4,21 +4,20 @@
 
 | Prüfung | Werkzeug | Ergebnis |
 |---|---|---|
-| PothosKit kompilieren | Swift 6.1.3 (Linux, `swift build`) | ✅ ohne Fehler und Warnungen |
-| PothosKit-Tests | `swift test` (XCTest, Linux) | ✅ **62 Tests, 0 Fehler** |
-| Syntaxprüfung aller App-, Test- und Widget-Dateien | `swiftc -parse` | ✅ keine Syntaxfehler (~9.700 Zeilen) |
-| Symbolprüfung | Skript: jeder verwendete Typ ist in App, PothosKit oder Apple-Framework definiert | ✅ |
-| Xcode-Projektdatei | Parser `pbxproj` (Python), ID-/Referenzprüfung | ✅ 3 Targets, 43 Objekte, alle Referenzen aufgelöst |
-| String Catalog | JSON-Validierung | ✅ 864 Schlüssel, 402 englisch übersetzt |
-| App-Icon | gerendert (Chromium) und visuell geprüft | ✅ 1024×1024, Varianten dark/tinted |
+| PothosKit kompilieren und testen | Swift 6.1 (Linux) und Xcode 16.4 (macOS, GitHub Actions) | ✅ **62/62** |
+| iOS-App kompilieren | Xcode 16.4, iOS 18 SDK (Simulator- und Geräte-Build, Debug und Release) | ✅ |
+| App-Tests `PothosTests` | iPhone-16-Pro-Simulator | ✅ **8/8** |
+| UI-Tests `PothosUITests` | iPhone-16-Pro-Simulator | ✅ **5/5** + Screenshot-Tour |
+| Unsignierte `.ipa` | GitHub Actions Artefakt `Pothos-unsigned-ipa` | ✅ |
+| Screenshots der Hauptbildschirme | Artefakt `Pothos-screenshots` | ✅ |
 
-## Was noch nicht ausgeführt werden konnte
+Beim ersten echten Build gab es genau **einen** Compilerfehler (eine fehlende `public`-Freigabe). Er wurde behoben. Ein Test war vom Systemdatum abhängig und wurde korrigiert. Ein UI-Test wurde robuster gemacht, weil XCUITest das Toolbar-Menü im Simulator nicht zuverlässig antippen kann.
 
-In der Entwicklungsumgebung standen **weder macOS noch Xcode** zur Verfügung. Deshalb gilt:
+## Was noch nicht geprüft ist
 
-- Die iOS-App (SwiftUI, SwiftData, UserNotifications, LocalAuthentication, Charts, VisionKit, HealthKit, PDF) wurde **nicht kompiliert**. Typprüfungsfehler in SwiftUI-Code sind möglich (siehe INSTALLATION.md › „Erster Build: Fehler beheben“).
-- `PothosTests` (8 App-Tests) und `PothosUITests` (5 UI-Tests) wurden **nicht ausgeführt**.
-- Laufzeitverhalten auf dem iPhone (Benachrichtigungszustellung, Face ID, Kamera, Health) ist **nicht** geprüft.
+- Laufzeitverhalten auf einem **physischen iPhone**: Zustellung von Benachrichtigungen (inkl. Snooze und Fokus), Face ID, Kamera bzw. Barcode-Scan, Apple Health.
+- Die optionale Widget-Extension (wird nur über `project.widgets.yml` gebaut).
+- Das Widget-Target gehört nicht zur CI.
 
 ## Abgedeckte Logik (PothosKit, ausgeführt)
 
@@ -35,7 +34,7 @@ In der Entwicklungsumgebung standen **weder macOS noch Xcode** zur Verfügung. D
 
 Ausführen: `cd PothosKit && swift test` (macOS mit Xcode oder Linux mit Swift ≥ 6.0).
 
-## App- und UI-Tests (auf dem Mac auszuführen)
+## App- und UI-Tests (laufen in der CI)
 
 - `PothosTests`: SwiftData-Round-Trip und Neustart (In-Memory-Container), Restore über `replaceAll`, Benachrichtigungs-Trigger (Wochentag, Einmal-Termine), Router/Deep Links, ISBN-Normalisierung, PDF-Erzeugung, Backup-Datei schreiben und lesen, App-Group-ID.
 - `PothosUITests`: Onboarding überspringen, alle Tabs, Morgen-Check-in (Kurzversion), Gewohnheit anlegen und abhaken, Ziel anlegen. Die App startet dabei mit `-uitesting` (In-Memory-Daten, echte Daten bleiben unberührt).
@@ -46,7 +45,7 @@ xcodebuild test -project Pothos.xcodeproj -scheme Pothos -destination 'platform=
 
 ## Akzeptanzkriterien der ersten Version (Abschnitt 33)
 
-Legende: **T** = durch ausgeführten Test (PothosKit) belegt · **I** = implementiert, Prüfung auf dem iPhone ausstehend · **D** = dokumentiert
+Legende: **T** = durch ausgeführten Test belegt (PothosKit, App- oder UI-Test) · **I** = implementiert und kompiliert, Prüfung auf dem iPhone ausstehend · **D** = dokumentiert
 
 | Kriterium | Status | Nachweis / Prüfung |
 |---|---|---|
@@ -77,7 +76,7 @@ Legende: **T** = durch ausgeführten Test (PothosKit) belegt · **I** = implemen
 
 ### Prüfliste für das iPhone
 
-1. Build in Xcode erfolgreich (ggf. Fix-its übernehmen).
+1. Installation per Sideloadly oder TestFlight (WINDOWS.md) bzw. Xcode (INSTALLATION.md).
 2. Onboarding vollständig durchlaufen, dann in den Einstellungen erneut öffnen.
 3. Morgen-Check-in → Dashboard zeigt Mission und Prioritäten, die Gewohnheit „Morgen-Check-in“ ist erfüllt.
 4. Gewohnheit abhaken, Wert erfassen, auslassen, Pause anlegen → Detailstatistik.

@@ -19,6 +19,7 @@ GitHub stellt kostenlose Mac-Rechner („Runner“) bereit. Der mitgelieferte Wo
 1. Er kompiliert und testet den Kern (Linux und macOS).
 2. Er kompiliert die iOS-App und führt App- und UI-Tests im iPhone-Simulator aus.
 3. Er erstellt eine **unsignierte App-Datei** `Pothos-unsigned.ipa` zum Herunterladen.
+4. Er fotografiert die Hauptbildschirme im Simulator (Artefakt `Pothos-screenshots`).
 
 So geht's unter Windows:
 
@@ -32,7 +33,7 @@ So geht's unter Windows:
 4. Auf GitHub im Repository den Reiter **Actions** öffnen. Ein grüner Haken bedeutet, dass die App kompiliert und die Tests bestanden hat.
 5. Im erfolgreichen Lauf unten unter **Artifacts** die Datei `Pothos-unsigned-ipa` herunterladen (ZIP mit der `.ipa`).
 
-> Solange die App noch nie auf einem echten Mac kompiliert wurde, ist der erste Lauf vermutlich rot. Das ist erwartet: Die Protokolle zeigen die genauen Fehler, die ich dann beheben kann.
+> Unter **Artifacts** findest du außerdem `Pothos-screenshots` mit Bildschirmfotos der wichtigsten Ansichten (mit Beispieldaten).
 
 ---
 

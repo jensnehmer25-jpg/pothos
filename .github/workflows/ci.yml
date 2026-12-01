@@ -15,7 +15,7 @@ jobs:
     runs-on: ubuntu-latest
     container: swift:6.1-noble
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Test PothosKit
         working-directory: PothosKit
         run: swift test
@@ -24,7 +24,7 @@ jobs:
     runs-on: macos-15
     timeout-minutes: 60
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Show Xcode version
         run: xcodebuild -version
       - name: Test PothosKit (macOS)
@@ -46,7 +46,21 @@ jobs:
             -project Pothos.xcodeproj -scheme Pothos \
             -destination "platform=iOS Simulator,name=$DEVICE" \
             -derivedDataPath build \
+            -resultBundlePath build/TestResults.xcresult \
             CODE_SIGNING_ALLOWED=NO
+      - name: Export screenshots
+        if: ${{ !cancelled() && hashFiles('build/TestResults.xcresult/Info.plist') != '' }}
+        run: |
+          mkdir -p screenshots
+          xcrun xcresulttool export attachments --path build/TestResults.xcresult --output-path screenshots || true
+          ls screenshots | head -40
+      - name: Upload screenshots
+        if: ${{ !cancelled() && hashFiles('screenshots/*') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: Pothos-screenshots
+          path: screenshots
+          retention-days: 14
       - name: Build unsigned device app (.ipa)
         if: ${{ !cancelled() }}
         run: |

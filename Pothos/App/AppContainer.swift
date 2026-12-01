@@ -87,6 +87,15 @@ final class AppContainer {
         if uiTesting && args.contains("-skipOnboarding") {
             store.updateProfile { $0.onboardingCompleted = true; $0.name = "Test" }
         }
+        if uiTesting && args.contains("-sampleData") {
+            // Screenshot tour: starter templates + clearly marked sample data.
+            Seeder.seedHabits(store)
+            Seeder.seedBooks(store)
+            Seeder.adoptManifestoDraft(store)
+            Seeder.importSampleData(store)
+            store.startProgramme(on: store.today.adding(days: -11))
+            store.updateProfile { $0.name = "Demo" }
+        }
         AppLanguage.current = store.settings.language
         let container = AppContainer(store: store, isUITesting: uiTesting)
         container.wire()
