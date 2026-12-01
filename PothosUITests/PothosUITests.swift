@@ -34,9 +34,21 @@ final class PothosUITests: XCTestCase {
 
     func testMorningCheckInShortVersion() {
         let app = launch()
-        app.navigationBars.buttons["Schnell erfassen"].firstMatch.tap()
-        app.buttons["Morgen-Check-in"].firstMatch.tap()
-        let mission = app.textFields["missionField"].firstMatch
+        // Before 14:00 the dashboard shows a prominent ritual card; the status chip is always there.
+        let card = app.buttons["morningRitualCard"]
+        if card.waitForExistence(timeout: 3) && card.isHittable {
+            card.tap()
+        } else {
+            let chip = app.buttons["morningChip"]
+            var swipes = 0
+            while !(chip.exists && chip.isHittable) && swipes < 8 {
+                app.swipeUp()
+                swipes += 1
+            }
+            chip.tap()
+        }
+        // Multi-line text fields may be exposed as text views – match any element type.
+        let mission = app.descendants(matching: .any).matching(identifier: "missionField").firstMatch
         if mission.waitForExistence(timeout: 3) {
             mission.tap()
             mission.typeText("Heute zählt die wichtigste Aufgabe.")

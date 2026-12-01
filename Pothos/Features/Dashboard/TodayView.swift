@@ -149,12 +149,12 @@ struct RitualStatusRow: View {
 
     var body: some View {
         HStack(spacing: 10) {
-            chip(title: String(localized: "Morgen-Check-in"), done: morningDone) { router.sheet = .morning }
-            chip(title: String(localized: "Abend-Check-in"), done: eveningDone) { router.sheet = .evening }
+            chip(title: String(localized: "Morgen-Check-in"), done: morningDone, id: "morningChip") { router.sheet = .morning }
+            chip(title: String(localized: "Abend-Check-in"), done: eveningDone, id: "eveningChip") { router.sheet = .evening }
         }
     }
 
-    private func chip(title: String, done: Bool, action: @escaping () -> Void) -> some View {
+    private func chip(title: String, done: Bool, id: String, action: @escaping () -> Void) -> some View {
         Button(action: action) {
             HStack(spacing: 6) {
                 Image(systemName: done ? "checkmark.circle.fill" : "circle.dashed")
@@ -168,6 +168,7 @@ struct RitualStatusRow: View {
         }
         .buttonStyle(.plain)
         .accessibilityValue(done ? Text("erledigt") : Text("offen"))
+        .accessibilityIdentifier(id)
     }
 }
 
